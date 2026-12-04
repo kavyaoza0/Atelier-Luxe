@@ -125,11 +125,11 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <StaggerSection id="contact" className="py-16 sm:py-24 md:py-32 lg:py-40 bg-[#F5F2EC] border-t border-[#292722]/10 relative">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-8 md:px-12">
+    <StaggerSection id="contact" className="py-16 sm:py-24 md:py-32 lg:py-40 bg-canvas border-t border-ink/10 relative overflow-hidden">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12">
         {/* Folio Header with Expanding Hairline */}
-        <StaggerItem step={0} className="relative pb-5 sm:pb-6 mb-10 md:mb-16">
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.24em] sm:tracking-[0.26em] text-[#777765]">
+        <StaggerItem step={0} className="relative pb-5 sm:pb-6 mb-8 sm:mb-10 md:mb-16">
+          <div className="flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.24em] sm:tracking-[0.26em] text-muted">
             <span>04 — Your Space, Reimagined</span>
             <span className="hidden sm:inline">Commission Intake & Architectural Dossier</span>
           </div>
@@ -139,12 +139,12 @@ export const ContactSection: React.FC = () => {
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
             style={{ originX: 0 }}
-            className="absolute bottom-0 left-0 right-0 h-[1px] bg-[#292722]/15"
+            className="absolute bottom-0 left-0 right-0 h-[1px] bg-ink/12"
           />
         </StaggerItem>
 
-        {/* Section Heading & Studio Capacity Indicator */}
-        <StaggerItem step={1} className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 mb-12 sm:mb-16 md:mb-20">
+        {/* Section Heading & Calm Editorial Studio Availability */}
+        <StaggerItem step={1} className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 mb-10 sm:mb-16 md:mb-20">
           <div>
             <StaggeredHeading
               as="h2"
@@ -155,27 +155,21 @@ export const ContactSection: React.FC = () => {
               delay={0.1}
               staggerDelay={0.16}
               duration={0.9}
-              className="text-4xl sm:text-6xl md:text-7xl font-serif font-light text-[#292722] tracking-[-0.015em]"
+              className="text-4xl sm:text-6xl md:text-7xl font-serif font-light text-ink tracking-[-0.015em]"
             />
-            <p className="mt-3 sm:mt-4 text-base sm:text-lg text-[#34332F]/80 font-light max-w-xl leading-relaxed">
+            <p className="mt-3 sm:mt-4 text-base sm:text-lg text-ink/75 font-light max-w-xl leading-relaxed">
               Tell us a little about what you're imagining. We review every architectural inquiry personally.
             </p>
           </div>
 
-          {/* Live Studio Capacity Availability Badge */}
-          <div className="bg-[#E8E1D7]/70 border border-[#292722]/15 p-4 sm:p-5 max-w-md shrink-0 shadow-xs">
-            <div className="flex items-center gap-2 mb-1.5">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#292722] opacity-60" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#292722]" />
-              </span>
-              <span className="text-[10px] uppercase tracking-[0.22em] font-mono font-medium text-[#292722]">
-                Studio Availability Status
-              </span>
+          {/* Calm Studio Availability Note (no pulsing status dot) */}
+          <div className="bg-surface border border-ink/12 p-4 sm:p-5 max-w-md shrink-0">
+            <div className="text-[10px] uppercase tracking-[0.22em] font-mono font-medium text-muted mb-1.5">
+              Commission Schedule
             </div>
-            <p className="text-xs text-[#34332F]/85 font-light leading-relaxed">
-              Accepting commissions for <strong className="font-medium text-[#292722]">Q4 2026 / Q1 2027</strong>.
-              Currently <strong className="font-medium text-[#292722]">2 of 4</strong> residential envelopes allocated.
+            <p className="text-xs text-ink/80 font-light leading-relaxed">
+              Accepting commissions for <strong className="font-medium text-ink">Q4 2026 / Q1 2027</strong>.
+              Currently <strong className="font-medium text-ink">2 of 4</strong> residential envelopes allocated.
             </p>
           </div>
         </StaggerItem>
@@ -183,7 +177,7 @@ export const ContactSection: React.FC = () => {
         {/* Contact Layout: Interactive Form + Studio Details */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-start">
           {/* Interactive Form Column */}
-          <StaggerItem step={2} className="lg:col-span-7 bg-[#F5F2EC] p-4 sm:p-8 md:p-10 border border-[#292722]/15 shadow-[0_8px_32px_rgba(41,39,34,0.03)]">
+          <StaggerItem step={2} className="lg:col-span-7 bg-surface p-5 sm:p-8 md:p-10 border border-ink/12 shadow-[0_8px_32px_rgba(0,0,0,0.03)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.3)]">
             <AnimatePresence mode="wait">
               {submittedBrief ? (
                 <motion.div
@@ -194,39 +188,39 @@ export const ContactSection: React.FC = () => {
                   transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                   className="space-y-6 py-4"
                 >
-                  <div className="flex items-center gap-3 text-[#292722]">
-                    <CheckCircle2 className="w-6 h-6 text-[#1E1B18]" />
+                  <div className="flex items-center gap-3 text-ink">
+                    <CheckCircle2 className="w-6 h-6 text-ink" />
                     <div>
-                      <h3 className="font-serif text-2xl text-[#1E1B18]">Project Brief Staged</h3>
-                      <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-[#777765]">
+                      <h3 className="font-serif text-2xl text-ink">Project Brief Staged</h3>
+                      <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-muted">
                         Reference: {briefRef}
                       </span>
                     </div>
                   </div>
 
-                  <p className="text-sm sm:text-base text-[#34332F]/85 font-light leading-relaxed">
-                    Thank you, <strong className="font-medium text-[#292722]">{submittedBrief.name}</strong>. Your consultation dossier for a <strong className="font-medium text-[#292722]">{submittedBrief.projectType}</strong> project ({submittedBrief.scope}) has been compiled.
+                  <p className="text-sm sm:text-base text-ink/85 font-light leading-relaxed">
+                    Thank you, <strong className="font-medium text-ink">{submittedBrief.name}</strong>. Your consultation dossier for a <strong className="font-medium text-ink">{submittedBrief.projectType}</strong> project ({submittedBrief.scope}) has been compiled.
                   </p>
 
                   {/* Structured Architectural Dossier Preview */}
-                  <div className="bg-[#E8E1D7] p-6 text-xs text-[#292722] space-y-2.5 border border-[#292722]/15 font-mono shadow-xs">
-                    <div className="flex items-center justify-between border-b border-[#292722]/15 pb-2 mb-2 font-bold uppercase tracking-wider">
+                  <div className="bg-stone/60 p-5 sm:p-6 text-xs text-ink space-y-2.5 border border-ink/12 font-mono break-words">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-ink/12 pb-2 mb-2 font-bold uppercase tracking-wider">
                       <span>Atelier / 08 Commission Intake</span>
                       <span>{briefRef}</span>
                     </div>
-                    <div><span className="text-[#777765]">Client:</span> {submittedBrief.name} &lt;{submittedBrief.email}&gt;</div>
-                    {submittedBrief.phone && <div><span className="text-[#777765]">Phone:</span> {submittedBrief.phone}</div>}
-                    <div><span className="text-[#777765]">Typology:</span> {submittedBrief.projectType} · {submittedBrief.scope}</div>
-                    <div><span className="text-[#777765]">Investment Scale:</span> {currentTier.range} ({currentTier.label})</div>
-                    <div><span className="text-[#777765]">Material Affinity:</span> {submittedBrief.aesthetic}</div>
-                    <div><span className="text-[#777765]">Location:</span> {submittedBrief.location || 'Ahmedabad / India / Global'}</div>
-                    <div><span className="text-[#777765]">Target Schedule:</span> {submittedBrief.timeline}</div>
-                    <div className="pt-2 border-t border-[#292722]/15 text-[#292722]/90 italic">
-                      "{submittedBrief.description}"
+                    <div><span className="text-muted">Client:</span> {submittedBrief.name} &lt;{submittedBrief.email}&gt;</div>
+                    {submittedBrief.phone && <div><span className="text-muted">Phone:</span> {submittedBrief.phone}</div>}
+                    <div><span className="text-muted">Typology:</span> {submittedBrief.projectType} · {submittedBrief.scope}</div>
+                    <div><span className="text-muted">Investment Scale:</span> {currentTier.range} ({currentTier.label})</div>
+                    <div><span className="text-muted">Material Affinity:</span> {submittedBrief.aesthetic}</div>
+                    <div><span className="text-muted">Location:</span> {submittedBrief.location || 'Ahmedabad / India / Global'}</div>
+                    <div><span className="text-muted">Target Schedule:</span> {submittedBrief.timeline}</div>
+                    <div className="pt-2 border-t border-ink/12 text-ink/90 italic">
+                      &ldquo;{submittedBrief.description}&rdquo;
                     </div>
                   </div>
 
-                  <p className="text-xs text-[#777765] font-light leading-relaxed">
+                  <p className="text-xs text-muted font-light leading-relaxed">
                     Our principal architectural partners personally review every dossier to ensure alignment with our current commission schedule. We respond within two business days.
                   </p>
 
@@ -236,7 +230,7 @@ export const ContactSection: React.FC = () => {
                         href={`mailto:studio@atelier08.design?subject=${encodeURIComponent(`[${briefRef}] Project Inquiry: ${submittedBrief.projectType} - ${submittedBrief.name}`)}&body=${encodeURIComponent(
                           `Client: ${submittedBrief.name}\nEmail: ${submittedBrief.email}\nPhone: ${submittedBrief.phone || 'N/A'}\nTypology: ${submittedBrief.projectType}\nScope: ${submittedBrief.scope}\nInvestment Tier: ${currentTier.range}\nMaterial Affinity: ${submittedBrief.aesthetic}\nLocation: ${submittedBrief.location || 'Flexible'}\nTimeline: ${submittedBrief.timeline}\n\nProject Vision:\n${submittedBrief.description}`
                         )}`}
-                        className="inline-flex items-center gap-2 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium bg-[#1E1B18] text-[#F5F2EC] hover:bg-[#34332F] transition-colors"
+                        className="inline-flex items-center gap-2 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium bg-ink text-canvas hover:bg-ink-soft transition-colors"
                       >
                         <span>Launch Direct Email Client</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -260,19 +254,19 @@ export const ContactSection: React.FC = () => {
                           description: '',
                         });
                       }}
-                      className="px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium border border-[#292722]/30 text-[#292722] hover:bg-[#E8E1D7] transition-colors cursor-pointer"
+                      className="px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium border border-ink/25 text-ink hover:bg-stone/60 transition-colors cursor-pointer"
                     >
                       Draft Another Inquiry
                     </button>
                   </div>
                 </motion.div>
               ) : (
-                <form onSubmit={handleSubmit} noValidate className="space-y-7">
+                <form onSubmit={handleSubmit} noValidate className="space-y-6 sm:space-y-7">
                   {/* Name & Email Row */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="name" className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2 font-mono">
-                        Full Name <span className="text-[#777765]">*</span>
+                      <label htmlFor="name" className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2 font-mono">
+                        Full Name <span className="text-muted">*</span>
                       </label>
                       <input
                         type="text"
@@ -281,18 +275,18 @@ export const ContactSection: React.FC = () => {
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         placeholder="e.g. Maya Mehta"
-                        className={`w-full bg-[#E8E1D7]/40 border ${
-                          errors.name ? 'border-red-600' : 'border-[#292722]/20'
-                        } px-4 py-3 text-base sm:text-sm text-[#292722] placeholder-[#777765]/60 focus:outline-none focus:border-[#292722] transition-colors`}
+                        className={`w-full bg-canvas border ${
+                          errors.name ? 'border-red-600 dark:border-red-400' : 'border-ink/18'
+                        } px-4 py-3 text-base sm:text-sm text-ink placeholder-muted/60 focus:outline-none focus:border-ink transition-colors`}
                       />
                       {errors.name && (
-                        <p className="mt-1.5 text-xs text-red-600">{errors.name}</p>
+                        <p className="mt-1.5 text-xs text-red-600 dark:text-red-400">{errors.name}</p>
                       )}
                     </div>
 
                     <div>
-                      <label htmlFor="email" className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2 font-mono">
-                        Email Address <span className="text-[#777765]">*</span>
+                      <label htmlFor="email" className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2 font-mono">
+                        Email Address <span className="text-muted">*</span>
                       </label>
                       <input
                         type="email"
@@ -301,40 +295,43 @@ export const ContactSection: React.FC = () => {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="e.g. maya@example.com"
-                        className={`w-full bg-[#E8E1D7]/40 border ${
-                          errors.email ? 'border-red-600' : 'border-[#292722]/20'
-                        } px-4 py-3 text-base sm:text-sm text-[#292722] placeholder-[#777765]/60 focus:outline-none focus:border-[#292722] transition-colors`}
+                        className={`w-full bg-canvas border ${
+                          errors.email ? 'border-red-600 dark:border-red-400' : 'border-ink/18'
+                        } px-4 py-3 text-base sm:text-sm text-ink placeholder-muted/60 focus:outline-none focus:border-ink transition-colors`}
                       />
                       {errors.email && (
-                        <p className="mt-1.5 text-xs text-red-600">{errors.email}</p>
+                        <p className="mt-1.5 text-xs text-red-600 dark:text-red-400">{errors.email}</p>
                       )}
                     </div>
                   </div>
 
                   {/* Interactive Project Typology Selector Tiles */}
                   <div>
-                    <label className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2.5 font-mono">
+                    <label className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2.5 font-mono">
                       Project Typology
                     </label>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
-                      {PROJECT_TYPOLOGIES.map((typology) => {
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-2.5">
+                      {PROJECT_TYPOLOGIES.map((typology, idx) => {
                         const isActive = formData.projectType === typology.id;
+                        const isLast = idx === PROJECT_TYPOLOGIES.length - 1;
                         return (
                           <button
                             key={typology.id}
                             type="button"
                             onClick={() => setFormData({ ...formData, projectType: typology.id })}
-                            className={`p-3 text-left border transition-all duration-200 cursor-pointer ${
+                            className={`p-3 sm:p-3.5 text-left border transition-all duration-200 cursor-pointer ${
+                              isLast ? 'col-span-2 md:col-span-1' : ''
+                            } ${
                               isActive
-                                ? 'bg-[#1E1B18] text-[#F5F2EC] border-[#1E1B18] shadow-sm translate-y-[-1px]'
-                                : 'bg-[#E8E1D7]/30 text-[#292722] border-[#292722]/15 hover:border-[#292722]/40 hover:bg-[#E8E1D7]/60'
+                                ? 'bg-ink text-canvas border-ink shadow-xs translate-y-[-1px]'
+                                : 'bg-canvas text-ink border-ink/14 hover:border-ink/40 hover:bg-stone/50'
                             }`}
                           >
-                            <span className="block text-xs uppercase tracking-[0.14em] font-medium mb-1">
+                            <span className="block text-[11px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.14em] font-medium sm:mb-1 leading-snug">
                               {typology.label}
                             </span>
-                            <span className={`block text-[10px] leading-snug line-clamp-2 ${
-                              isActive ? 'text-[#F5F2EC]/75' : 'text-[#777765]'
+                            <span className={`hidden sm:block text-[10px] leading-snug line-clamp-2 ${
+                              isActive ? 'text-canvas/75' : 'text-muted'
                             }`}>
                               {typology.desc}
                             </span>
@@ -344,9 +341,9 @@ export const ContactSection: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Interactive Spatial Scale Pills */}
+                  {/* Interactive Spatial Scale Options */}
                   <div>
-                    <label className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2.5 font-mono">
+                    <label className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2.5 font-mono">
                       Spatial Scale
                     </label>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -359,15 +356,15 @@ export const ContactSection: React.FC = () => {
                             onClick={() => setFormData({ ...formData, scope: scope.id })}
                             className={`py-2.5 px-3 text-center border transition-all duration-200 cursor-pointer ${
                               isActive
-                                ? 'bg-[#1E1B18] text-[#F5F2EC] border-[#1E1B18] shadow-xs'
-                                : 'bg-[#E8E1D7]/30 text-[#292722] border-[#292722]/15 hover:border-[#292722]'
+                                ? 'bg-ink text-canvas border-ink'
+                                : 'bg-canvas text-ink border-ink/14 hover:border-ink'
                             }`}
                           >
                             <span className="block text-[11px] font-mono font-medium">
                               {scope.label}
                             </span>
                             <span className={`block text-[9px] uppercase tracking-wider mt-0.5 ${
-                              isActive ? 'text-[#F5F2EC]/70' : 'text-[#777765]'
+                              isActive ? 'text-canvas/70' : 'text-muted'
                             }`}>
                               {scope.tag}
                             </span>
@@ -378,15 +375,15 @@ export const ContactSection: React.FC = () => {
                   </div>
 
                   {/* Interactive Commission Investment Scale Slider */}
-                  <div className="bg-[#E8E1D7]/50 p-5 border border-[#292722]/15 space-y-3">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-2 border-b border-[#292722]/10">
+                  <div className="bg-stone/45 p-4 sm:p-5 border border-ink/12 space-y-3">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-2 border-b border-ink/10">
                       <div className="flex items-center gap-2">
-                        <SlidersHorizontal className="w-3.5 h-3.5 text-[#1E1B18]" />
-                        <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#1E1B18] font-mono">
+                        <SlidersHorizontal className="w-3.5 h-3.5 text-ink" />
+                        <span className="text-xs uppercase tracking-[0.2em] font-medium text-ink font-mono">
                           Commission Investment Scale
                         </span>
                       </div>
-                      <span className="text-xs font-mono font-medium text-[#1E1B18]">
+                      <span className="text-xs font-mono font-medium text-ink">
                         {currentTier.range}
                       </span>
                     </div>
@@ -400,9 +397,9 @@ export const ContactSection: React.FC = () => {
                         step="1"
                         value={formData.investmentTierIndex}
                         onChange={(e) => setFormData({ ...formData, investmentTierIndex: parseInt(e.target.value, 10) })}
-                        className="w-full accent-[#1E1B18] cursor-pointer h-2 bg-[#292722]/20 rounded-none touch-pan-x"
+                        className="w-full accent-ink cursor-pointer h-1.5 bg-ink/20 rounded-none touch-pan-x"
                       />
-                      <div className="flex justify-between text-[9px] uppercase tracking-wider font-mono text-[#777765] pt-2.5">
+                      <div className="flex justify-between text-[9px] uppercase tracking-wider font-mono text-muted pt-2.5">
                         <span>Tier I: Interior</span>
                         <span>Tier II: Master Craft</span>
                         <span>Tier III: Turnkey</span>
@@ -410,12 +407,12 @@ export const ContactSection: React.FC = () => {
                     </div>
 
                     {/* Dynamic Scope Summary Box */}
-                    <div className="bg-[#F5F2EC] p-3 text-xs border border-[#292722]/10 space-y-1">
-                      <div className="flex items-center justify-between text-[10px] font-mono text-[#777765]">
-                        <span className="text-[#1E1B18] font-medium uppercase">{currentTier.label}</span>
+                    <div className="bg-surface p-4 text-xs border border-ink/10 space-y-1.5">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-0.5 sm:gap-2 text-[10px] font-mono text-muted">
+                        <span className="text-ink font-medium uppercase">{currentTier.label}</span>
                         <span>{currentTier.timeline}</span>
                       </div>
-                      <p className="text-[#34332F]/85 font-light text-[11px] leading-relaxed">
+                      <p className="text-ink/80 font-light text-[11px] leading-relaxed">
                         {currentTier.scopeSummary}
                       </p>
                     </div>
@@ -424,22 +421,24 @@ export const ContactSection: React.FC = () => {
                   {/* Material Affinity & Location */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2 font-mono">
+                      <label className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2 font-mono">
                         Material Affinity
                       </label>
                       <select
                         value={formData.aesthetic}
                         onChange={(e) => setFormData({ ...formData, aesthetic: e.target.value })}
-                        className="w-full bg-[#E8E1D7]/40 border border-[#292722]/20 px-4 py-3 text-base sm:text-xs uppercase tracking-wider text-[#292722] focus:outline-none focus:border-[#292722] transition-colors cursor-pointer"
+                        className="w-full bg-canvas border border-ink/18 px-4 py-3 text-base sm:text-xs uppercase tracking-wider text-ink focus:outline-none focus:border-ink transition-colors cursor-pointer"
                       >
                         {AESTHETIC_AFFINITIES.map((aes) => (
-                          <option key={aes} value={aes}>{aes}</option>
+                          <option key={aes} value={aes} className="bg-surface text-ink">
+                            {aes}
+                          </option>
                         ))}
                       </select>
                     </div>
 
                     <div>
-                      <label htmlFor="location" className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2 font-mono">
+                      <label htmlFor="location" className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2 font-mono">
                         Project Location
                       </label>
                       <input
@@ -449,15 +448,15 @@ export const ContactSection: React.FC = () => {
                         value={formData.location}
                         onChange={(e) => setFormData({ ...formData, location: e.target.value })}
                         placeholder="e.g. Ahmedabad, Mumbai, London"
-                        className="w-full bg-[#E8E1D7]/40 border border-[#292722]/20 px-4 py-3 text-base sm:text-sm text-[#292722] placeholder-[#777765]/60 focus:outline-none focus:border-[#292722] transition-colors"
+                        className="w-full bg-canvas border border-ink/18 px-4 py-3 text-base sm:text-sm text-ink placeholder-muted/60 focus:outline-none focus:border-ink transition-colors"
                       />
                     </div>
                   </div>
 
                   {/* Project Description */}
                   <div>
-                    <label htmlFor="description" className="block text-xs uppercase tracking-[0.2em] font-medium text-[#292722] mb-2 font-mono">
-                      Project Vision & Lifestyle Rituals <span className="text-[#777765]">*</span>
+                    <label htmlFor="description" className="block text-xs uppercase tracking-[0.2em] font-medium text-ink mb-2 font-mono">
+                      Project Vision & Lifestyle Rituals <span className="text-muted">*</span>
                     </label>
                     <textarea
                       id="description"
@@ -466,12 +465,12 @@ export const ContactSection: React.FC = () => {
                       value={formData.description}
                       onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                       placeholder="Describe the architectural envelope, orientation, daylight requirements, or rituals you envision..."
-                      className={`w-full bg-[#E8E1D7]/40 border ${
-                        errors.description ? 'border-red-600' : 'border-[#292722]/20'
-                      } px-4 py-3 text-base sm:text-sm text-[#292722] placeholder-[#777765]/60 focus:outline-none focus:border-[#292722] transition-colors`}
+                      className={`w-full bg-canvas border ${
+                        errors.description ? 'border-red-600 dark:border-red-400' : 'border-ink/18'
+                      } px-4 py-3 text-base sm:text-sm text-ink placeholder-muted/60 focus:outline-none focus:border-ink transition-colors`}
                     />
                     {errors.description && (
-                      <p className="mt-1.5 text-xs text-red-600">{errors.description}</p>
+                      <p className="mt-1.5 text-xs text-red-600 dark:text-red-400">{errors.description}</p>
                     )}
                   </div>
 
@@ -481,7 +480,7 @@ export const ContactSection: React.FC = () => {
                       <button
                         type="submit"
                         disabled={isSubmitting}
-                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 min-h-[48px] text-xs uppercase tracking-[0.22em] font-medium bg-[#1E1B18] text-[#F5F2EC] hover:bg-[#34332F] transition-all disabled:opacity-50 cursor-pointer shadow-xs"
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 min-h-[48px] text-xs uppercase tracking-[0.22em] font-medium bg-ink text-canvas hover:bg-ink-soft transition-all disabled:opacity-50 cursor-pointer"
                       >
                         <span>{isSubmitting ? 'Compiling Dossier...' : 'Stage Architectural Dossier'}</span>
                         <ArrowUpRight className="w-4 h-4" />
@@ -494,25 +493,25 @@ export const ContactSection: React.FC = () => {
           </StaggerItem>
 
           {/* Studio Details Column with Monograph Aesthetic */}
-          <StaggerItem step={3} className="lg:col-span-5 space-y-10 lg:pl-4">
+          <StaggerItem step={3} className="lg:col-span-5 space-y-8 sm:space-y-10 lg:pl-4">
             <div>
-              <span className="text-xs uppercase tracking-[0.26em] font-medium text-[#777765] block mb-3 font-mono">
+              <span className="text-xs uppercase tracking-[0.26em] font-medium text-muted block mb-3 font-mono">
                 Studio Headquarters · Practice Datum
               </span>
-              <h3 className="font-serif text-2xl sm:text-3xl font-light text-[#292722] mb-4">
+              <h3 className="font-serif text-2xl sm:text-3xl font-light text-ink mb-4">
                 Atelier / 08 Studio
               </h3>
-              <p className="text-sm text-[#34332F]/80 font-light leading-relaxed">
+              <p className="text-sm text-ink/75 font-light leading-relaxed">
                 We accept a strictly limited number of commissions each year to ensure uncompromising creative immersion, material honesty, and on-site oversight from inception to handover.
               </p>
             </div>
 
-            <div className="space-y-6 pt-2 border-t border-[#292722]/15 text-sm">
+            <div className="space-y-5 sm:space-y-6 pt-6 border-t border-ink/12 text-sm">
               <div className="flex items-start gap-4">
-                <MapPin className="w-4 h-4 text-[#777765] mt-1 shrink-0" />
+                <MapPin className="w-4 h-4 text-muted mt-1 shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#777765] block mb-0.5 font-mono">Location</span>
-                  <p className="text-[#292722] font-light">
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-muted block mb-0.5 font-mono">Location</span>
+                  <p className="text-ink font-light">
                     Sindhu Bhavan Road, Bodakdev,<br />
                     Ahmedabad, Gujarat 380054, India
                   </p>
@@ -520,12 +519,12 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <Mail className="w-4 h-4 text-[#777765] mt-1 shrink-0" />
+                <Mail className="w-4 h-4 text-muted mt-1 shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#777765] block mb-0.5 font-mono">Inquiries</span>
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-muted block mb-0.5 font-mono">Inquiries</span>
                   <a
                     href="mailto:studio@atelier08.design"
-                    className="text-[#292722] hover:text-[#777765] transition-colors font-light"
+                    className="text-ink hover:text-muted transition-colors font-light"
                   >
                     studio@atelier08.design
                   </a>
@@ -533,12 +532,12 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <Phone className="w-4 h-4 text-[#777765] mt-1 shrink-0" />
+                <Phone className="w-4 h-4 text-muted mt-1 shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#777765] block mb-0.5 font-mono">Direct Line</span>
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-muted block mb-0.5 font-mono">Direct Line</span>
                   <a
                     href="tel:+917926560808"
-                    className="text-[#292722] hover:text-[#777765] transition-colors font-light"
+                    className="text-ink hover:text-muted transition-colors font-light"
                   >
                     +91 (0) 79 2656 0808
                   </a>
@@ -546,10 +545,10 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <Clock className="w-4 h-4 text-[#777765] mt-1 shrink-0" />
+                <Clock className="w-4 h-4 text-muted mt-1 shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#777765] block mb-0.5 font-mono">Consultations</span>
-                  <p className="text-[#292722] font-light">
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-muted block mb-0.5 font-mono">Consultations</span>
+                  <p className="text-ink font-light">
                     Monday — Friday, 10:00 – 18:30 IST<br />
                     By prior appointment only
                   </p>
@@ -557,14 +556,14 @@ export const ContactSection: React.FC = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <Instagram className="w-4 h-4 text-[#777765] mt-1 shrink-0" />
+                <Instagram className="w-4 h-4 text-muted mt-1 shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[#777765] block mb-0.5 font-mono">Monograph Journal</span>
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-muted block mb-0.5 font-mono">Monograph Journal</span>
                   <a
                     href="https://instagram.com"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#292722] hover:text-[#777765] transition-colors font-light"
+                    className="text-ink hover:text-muted transition-colors font-light"
                   >
                     @atelier08.studio ↗
                   </a>

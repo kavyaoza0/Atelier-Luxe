@@ -75,9 +75,9 @@ export const CustomCursor: React.FC = () => {
           animate={{ scale: 1, opacity: 1 }}
           exit={{ scale: 0.4, opacity: 0 }}
           transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="-translate-x-1/2 -translate-y-1/2 w-20 h-20 sm:w-[88px] sm:h-[88px] rounded-full bg-[#292722]/92 backdrop-blur-md text-[#F5F2EC] border border-[#F5F2EC]/20 shadow-[0_16px_40px_rgba(41,39,34,0.35)] flex flex-col items-center justify-center p-2 text-center"
+          className="-translate-x-1/2 -translate-y-1/2 w-20 h-20 sm:w-[88px] sm:h-[88px] rounded-full bg-[#1C1A17]/92 backdrop-blur-md text-[#F3EFE6] border border-[#F3EFE6]/25 shadow-[0_16px_40px_rgba(0,0,0,0.4)] flex flex-col items-center justify-center p-2 text-center"
         >
-          <span className="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase font-sans font-medium text-[#F5F2EC] leading-tight">
+          <span className="text-[9px] sm:text-[10px] tracking-[0.22em] uppercase font-sans font-medium text-[#F3EFE6] leading-tight">
             {cursorText || 'Inspect ↗'}
           </span>
           <span className="text-[8px] tracking-[0.26em] uppercase text-[#B5A99A] mt-0.5">
@@ -91,7 +91,7 @@ export const CustomCursor: React.FC = () => {
             scale: isVisible ? 1 : 0,
           }}
           transition={{ duration: 0.15 }}
-          className="-translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-[#292722]/50 border border-white/40 shadow-sm"
+          className="-translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-ink/60 border border-canvas/70 shadow-sm"
         />
       )}
     </motion.div>

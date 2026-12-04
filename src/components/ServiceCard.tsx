@@ -100,7 +100,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
           rotateY: shouldReduceMotion ? 0 : rotateY,
           transformStyle: 'preserve-3d',
         }}
-        className="group relative flex flex-col justify-between p-8 sm:p-10 bg-[#FAF8F5] border border-[#292722]/15 hover:border-[#292722]/35 transition-colors duration-500 will-change-transform shadow-[0_4px_20px_rgba(41,39,34,0.03)] hover:shadow-[0_20px_45px_rgba(41,39,34,0.08)] select-none"
+        className="group relative flex flex-col justify-between p-5 sm:p-8 lg:p-10 bg-surface border border-ink/12 hover:border-ink/30 transition-colors duration-500 will-change-transform shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_24px_rgba(0,0,0,0.28)] hover:shadow-[0_20px_45px_rgba(0,0,0,0.08)] dark:hover:shadow-[0_20px_45px_rgba(0,0,0,0.45)] select-none"
       >
         {/* Dynamic Cursor-Tracking Perimeter Border Gleam */}
         <motion.div
@@ -119,18 +119,18 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
         {/* Top Folio and Card Body (Uniform Single-Plane Tilt) */}
         <div>
           {/* Top Folio: Discipline Number & Fine-Line Animated Icon */}
-          <div className="flex items-start justify-between pb-8 mb-8 border-b border-[#292722]/10">
+          <div className="flex items-start justify-between pb-5 mb-5 sm:pb-8 sm:mb-8 border-b border-ink/10">
             <div>
-              <span className="font-serif text-3xl sm:text-4xl text-[#777765] group-hover:text-[#292722] transition-colors font-light block leading-none">
+              <span className="font-serif text-3xl sm:text-4xl text-muted group-hover:text-ink transition-colors font-light block leading-none">
                 {discipline.number}
               </span>
-              <span className="text-[10px] uppercase tracking-[0.24em] font-mono text-[#777765] mt-2 block">
+              <span className="text-[10px] uppercase tracking-[0.24em] font-mono text-muted mt-2 block">
                 {meta.tag}
               </span>
             </div>
 
             {/* Architectural Drafting Icon Badge with Sequential Stroke Reveals */}
-            <div className="relative p-3.5 bg-[#E8E1D7]/25 group-hover:bg-[#E8E1D7]/55 border border-[#292722]/15 transition-all duration-500 shrink-0">
+            <div className="relative p-3.5 bg-stone/35 group-hover:bg-stone/65 border border-ink/12 transition-all duration-500 shrink-0">
               <ArchitecturalServiceIcon
                 discipline={discipline.id}
                 inView={inViewSection}
@@ -141,28 +141,28 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
           </div>
 
           {/* Title & Subtitle */}
-          <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#292722] mb-2 leading-tight">
+          <h3 className="text-2xl sm:text-3xl font-serif font-light text-ink mb-2 leading-tight">
             {discipline.title}
           </h3>
 
-          <div className="text-[11px] uppercase tracking-[0.2em] font-mono text-[#777765] mb-5">
+          <div className="text-[11px] uppercase tracking-[0.2em] font-mono text-muted mb-5">
             {discipline.subtitle}
           </div>
 
           {/* Summary Narrative */}
-          <p className="text-sm sm:text-base text-[#34332F]/85 font-light leading-relaxed mb-6">
+          <p className="text-sm sm:text-base text-ink/80 font-light leading-relaxed mb-6">
             {discipline.summary}
           </p>
 
           {/* Tolerance Datum Tag */}
-          <div className="pt-3 pb-3 border-t border-b border-[#292722]/10 text-[10px] font-mono text-[#777765] tracking-[0.14em]">
-            <span className="text-[#292722] font-medium">{discipline.toleranceSpec}</span>
+          <div className="pt-3 pb-3 border-t border-b border-ink/10 text-[10px] font-mono text-muted tracking-[0.14em]">
+            <span className="text-ink font-medium">{discipline.toleranceSpec}</span>
           </div>
 
           {/* Milestone Preview */}
-          <div className="mt-4 text-xs text-[#777765] font-light">
-            <span className="font-mono uppercase tracking-[0.18em] text-[10px] text-[#292722] block mb-1">
-              Key Milestone:
+          <div className="mt-4 text-xs text-muted font-light">
+            <span className="font-mono uppercase tracking-[0.18em] text-[10px] text-ink block mb-1">
+              Key Milestone
             </span>
             {discipline.keyMilestone}
           </div>
@@ -175,42 +175,42 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
                 animate={{ opacity: 1, height: 'auto' }}
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                className="pt-6 mt-6 border-t border-[#292722]/10 space-y-6 overflow-hidden"
+                className="pt-6 mt-6 border-t border-ink/10 space-y-6 overflow-hidden"
               >
                 {/* Detailed Methodology Prose */}
-                <p className="text-xs sm:text-sm text-[#34332F]/80 font-light leading-relaxed">
+                <p className="text-xs sm:text-sm text-ink/80 font-light leading-relaxed">
                   {discipline.details}
                 </p>
 
                 {/* Deliverables List */}
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.22em] font-mono font-medium text-[#292722] block mb-2.5">
+                  <span className="text-[10px] uppercase tracking-[0.22em] font-mono font-medium text-ink block mb-2.5">
                     Architectural Scope & Rigour
                   </span>
-                  <ul className="space-y-2 text-xs text-[#34332F]/80 font-light">
+                  <ul className="space-y-2 text-xs text-ink/80 font-light">
                     {discipline.deliverables.map((item, idx) => (
                       <li key={idx} className="flex items-start gap-2.5">
-                        <span className="text-[#777765] font-serif text-sm leading-none">—</span>
+                        <span className="text-muted font-serif text-sm leading-none">—</span>
                         <span className="leading-snug">{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                {/* Lead Quote */}
-                <blockquote className="pl-4 border-l-2 border-[#292722]/30 italic font-serif text-xs sm:text-sm text-[#777765] leading-relaxed">
-                  "{discipline.leadArchitectQuote}"
+                {/* Clean Editorial Quote (no left stripe) */}
+                <blockquote className="pt-3 border-t border-ink/10 italic font-serif text-xs sm:text-sm text-muted leading-relaxed">
+                  &ldquo;{discipline.leadArchitectQuote}&rdquo;
                 </blockquote>
 
-                {/* Photography Asset Study with Resilient Fallback & Lightbox Trigger */}
+                {/* Photography Asset Study with Clean Caption Below */}
                 {discipline.photographyAsset && (
-                  <div className="mt-4 space-y-2">
-                    <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.2em] text-[#777765]">
+                  <div className="mt-4 space-y-2.5">
+                    <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.2em] text-muted">
                       <span>Study Plate · {discipline.number}</span>
                       <button
                         type="button"
                         onClick={() => setIsPhotoInspectOpen(true)}
-                        className="inline-flex items-center gap-1 text-[#292722] hover:text-[#777765] transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 text-ink hover:text-muted transition-colors cursor-pointer"
                       >
                         <Eye className="w-3 h-3" />
                         <span>Inspect Study</span>
@@ -219,7 +219,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
 
                     <div
                       onClick={() => setIsPhotoInspectOpen(true)}
-                      className="relative aspect-[16/10] overflow-hidden bg-[#E8E1D7] border border-[#292722]/15 shadow-sm group/photo cursor-pointer"
+                      className="relative aspect-[16/10] overflow-hidden bg-stone border border-ink/12 group/photo cursor-pointer"
                     >
                       <img
                         src={discipline.photographyAsset}
@@ -237,24 +237,18 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
                         referrerPolicy="no-referrer"
                       />
 
-                      {/* Corner Crosshairs */}
-                      <span className="absolute top-2 left-2 text-[9px] font-mono text-white/70 drop-shadow-xs pointer-events-none">+</span>
-                      <span className="absolute top-2 right-2 text-[9px] font-mono text-white/70 drop-shadow-xs pointer-events-none">+</span>
-                      <span className="absolute bottom-2 left-2 text-[9px] font-mono text-white/70 drop-shadow-xs pointer-events-none">+</span>
-                      <span className="absolute bottom-2 right-2 text-[9px] font-mono text-white/70 drop-shadow-xs pointer-events-none">+</span>
-
-                      {/* Expand Overlay Pill */}
-                      <div className="absolute inset-0 bg-[#292722]/20 opacity-0 group-hover/photo:opacity-100 transition-opacity flex items-center justify-center">
-                        <span className="px-3 py-1.5 bg-[#292722]/90 text-white text-[10px] font-mono uppercase tracking-[0.2em] backdrop-blur-xs flex items-center gap-1.5 shadow-md">
-                          <Maximize2 className="w-3 h-3 text-[#E8E1D7]" />
+                      {/* Subtle Hover Enlarge Action */}
+                      <div className="absolute inset-0 bg-[#12110F]/25 opacity-0 group-hover/photo:opacity-100 transition-opacity flex items-center justify-center">
+                        <span className="px-3.5 py-1.5 bg-[#181613]/88 text-[#F3EFE6] border border-white/15 text-[10px] font-mono uppercase tracking-[0.2em] backdrop-blur-sm flex items-center gap-1.5">
+                          <Maximize2 className="w-3 h-3 text-[#D6CFC3]" />
                           <span>Enlarge Study</span>
                         </span>
                       </div>
-
-                      <div className="absolute bottom-2 left-2 right-2 text-[9px] uppercase tracking-[0.14em] font-mono text-white/95 bg-[#292722]/85 px-2.5 py-1 backdrop-blur-xs line-clamp-1">
-                        {discipline.photoCaption}
-                      </div>
                     </div>
+
+                    <p className="text-[10px] uppercase tracking-[0.14em] font-mono text-muted leading-snug">
+                      {discipline.photoCaption}
+                    </p>
                   </div>
                 )}
               </motion.div>
@@ -263,43 +257,43 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
         </div>
 
         {/* Bottom Toggle Bar */}
-        <div className="pt-6 mt-8 border-t border-[#292722]/10 flex items-center justify-between">
+        <div className="pt-5 mt-6 sm:pt-6 sm:mt-8 border-t border-ink/10 flex items-center justify-between">
           <button
             type="button"
             onClick={onToggleExpand}
-            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-medium text-[#777765] group-hover:text-[#292722] transition-colors focus:outline-none cursor-pointer"
+            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-medium text-muted group-hover:text-ink transition-colors focus:outline-none cursor-pointer whitespace-nowrap min-h-[36px]"
             aria-label={`${isExpanded ? 'Collapse' : 'Expand'} scope for ${discipline.title}`}
           >
             <span>{isExpanded ? 'Collapse Scope' : 'Explore Scope'}</span>
             {isExpanded ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
           </button>
 
-          <DisciplineIcon className="w-3.5 h-3.5 text-[#777765]/60 group-hover:text-[#292722] transition-colors" />
+          <DisciplineIcon className="w-3.5 h-3.5 text-muted/60 group-hover:text-ink transition-colors" />
         </div>
       </motion.article>
 
       {/* Enlarged High-Resolution Study Plate Modal */}
       <AnimatePresence>
         {isPhotoInspectOpen && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-[#141311]/90 backdrop-blur-md">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-8 bg-[#12110F]/88 backdrop-blur-md">
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 16 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 16 }}
               transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-              className="relative w-full max-w-4xl bg-[#FAF8F5] border border-[#292722]/20 shadow-2xl p-6 sm:p-10 overflow-hidden"
+              className="relative w-full max-w-4xl max-h-[90dvh] overflow-y-auto bg-surface text-ink border border-ink/18 shadow-2xl p-5 sm:p-10"
             >
               {/* Modal Header */}
-              <div className="flex items-center justify-between pb-4 mb-6 border-b border-[#292722]/10 text-xs font-mono uppercase tracking-[0.2em] text-[#777765]">
+              <div className="flex items-center justify-between pb-4 mb-6 border-b border-ink/10 text-xs font-mono uppercase tracking-[0.2em] text-muted">
                 <div className="flex items-center gap-2">
-                  <span className="text-[#292722] font-semibold">Discipline 0{discipline.number}</span>
+                  <span className="text-ink font-semibold">Discipline 0{discipline.number}</span>
                   <span className="opacity-40">/</span>
                   <span>{discipline.title}</span>
                 </div>
                 <button
                   type="button"
                   onClick={() => setIsPhotoInspectOpen(false)}
-                  className="flex items-center gap-1.5 text-[#777765] hover:text-[#292722] transition-colors p-1 cursor-pointer"
+                  className="flex items-center gap-1.5 text-muted hover:text-ink transition-colors p-1 cursor-pointer"
                   aria-label="Close study plate"
                 >
                   <X className="w-4 h-4" />
@@ -307,8 +301,8 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
                 </button>
               </div>
 
-              {/* Large Image Frame */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E8E1D7] border border-[#292722]/15 shadow-inner">
+              {/* Large Unobstructed Image Frame */}
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-stone border border-ink/12">
                 <img
                   src={discipline.photographyAsset || fallbackUrl}
                   alt={discipline.photoCaption || discipline.title}
@@ -319,25 +313,19 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
-
-                {/* Fine Crosshairs */}
-                <span className="absolute top-3 left-3 text-xs font-mono text-white/80">+</span>
-                <span className="absolute top-3 right-3 text-xs font-mono text-white/80">+</span>
-                <span className="absolute bottom-3 left-3 text-xs font-mono text-white/80">+</span>
-                <span className="absolute bottom-3 right-3 text-xs font-mono text-white/80">+</span>
               </div>
 
               {/* Study Plate Caption and Specifications */}
-              <div className="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-[#292722]/10">
+              <div className="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-ink/10">
                 <div>
-                  <h4 className="text-base sm:text-lg font-serif font-light text-[#292722]">
+                  <h4 className="text-base sm:text-lg font-serif font-light text-ink">
                     {discipline.photoCaption}
                   </h4>
-                  <p className="text-xs text-[#777765] font-mono uppercase tracking-[0.16em] mt-1">
+                  <p className="text-xs text-muted font-mono uppercase tracking-[0.16em] mt-1">
                     {discipline.toleranceSpec}
                   </p>
                 </div>
-                <div className="shrink-0 text-xs font-mono uppercase tracking-[0.2em] text-[#292722] bg-[#E8E1D7] px-3 py-1.5">
+                <div className="shrink-0 text-[10px] font-mono uppercase tracking-[0.2em] text-muted">
                   Archival Study Monograph
                 </div>
               </div>

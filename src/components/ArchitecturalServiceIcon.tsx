@@ -60,7 +60,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="50"
           x2="56"
           y2="50"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.15"
           strokeLinecap="round"
           {...getStrokeMotion(0.05, 0.8)}
@@ -70,7 +70,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="47"
           x2="8"
           y2="53"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           {...getStrokeMotion(0.12, 0.4)}
@@ -80,7 +80,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="47"
           x2="56"
           y2="53"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           {...getStrokeMotion(0.15, 0.4)}
@@ -92,7 +92,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="50"
           x2="18"
           y2="28"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.1"
           strokeLinecap="round"
           {...getStrokeMotion(0.2, 0.75)}
@@ -102,7 +102,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="50"
           x2="46"
           y2="28"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.1"
           strokeLinecap="round"
           {...getStrokeMotion(0.25, 0.75)}
@@ -112,7 +112,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="50"
           x2="32"
           y2="34"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           strokeDasharray="1.5 2"
@@ -122,7 +122,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 3: Cantilevered Pavilion Roof Plane (Axonometric) */}
         <motion.path
           d="M 10 28 L 32 16 L 54 28 L 32 40 Z"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.25"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -132,7 +132,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 4: Roof Fascia Depth Return */}
         <motion.path
           d="M 10 28 L 10 32 L 32 44 L 54 32 L 54 28"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.0"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -143,7 +143,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="40"
           x2="32"
           y2="44"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.0"
           strokeLinecap="round"
           {...getStrokeMotion(0.56, 0.4)}
@@ -155,14 +155,14 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="9"
           x2="26"
           y2="21"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           {...getStrokeMotion(0.65, 0.6)}
         />
         <motion.path
           d="M 19 14 A 6 6 0 0 1 24 19"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.8"
           strokeLinecap="round"
           {...getStrokeMotion(0.72, 0.5)}
@@ -171,7 +171,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 6: Portal Aperture Threshold */}
         <motion.path
           d="M 27 50 L 27 38 L 37 38 L 37 50"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="0.95"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -184,7 +184,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="16"
           x2="59"
           y2="44"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.75"
           strokeDasharray="2 2"
           {...getStrokeMotion(0.85, 0.6)}
@@ -194,7 +194,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="16"
           x2="61"
           y2="16"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.75"
           {...getStrokeMotion(0.9, 0.3)}
         />
@@ -203,7 +203,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="44"
           x2="61"
           y2="44"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.75"
           {...getStrokeMotion(0.92, 0.3)}
         />
@@ -227,7 +227,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="52"
           x2="56"
           y2="52"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.15"
           strokeLinecap="round"
           {...getStrokeMotion(0.05, 0.8)}
@@ -236,7 +236,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 2: Outer Monolithic Spatial Portal Frame */}
         <motion.path
           d="M 12 52 L 12 14 L 52 14 L 52 52"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.25"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -246,7 +246,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 3: Architectural Shadow Gap Incision Reveal */}
         <motion.path
           d="M 16 52 L 16 18 L 48 18 L 48 52"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -260,7 +260,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="14"
           x2="22"
           y2="24"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.0"
           strokeLinecap="round"
           {...getStrokeMotion(0.42, 0.65)}
@@ -270,7 +270,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="14"
           x2="42"
           y2="24"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.0"
           strokeLinecap="round"
           {...getStrokeMotion(0.45, 0.65)}
@@ -280,7 +280,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="52"
           x2="22"
           y2="46"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           {...getStrokeMotion(0.5, 0.6)}
@@ -290,7 +290,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="52"
           x2="42"
           y2="46"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           {...getStrokeMotion(0.53, 0.6)}
@@ -299,7 +299,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         {/* Step 5: Recessed Inner Portal Elevation */}
         <motion.path
           d="M 22 24 L 42 24 L 42 46 L 22 46 Z"
-          stroke="#292722"
+          stroke="var(--theme-ink)"
           strokeWidth="1.15"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -312,7 +312,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="46"
           x2="24"
           y2="52"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.75"
           strokeLinecap="round"
           {...getStrokeMotion(0.72, 0.5)}
@@ -322,7 +322,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="46"
           x2="40"
           y2="52"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.75"
           strokeLinecap="round"
           {...getStrokeMotion(0.75, 0.5)}
@@ -334,7 +334,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="18"
           x2="38"
           y2="18"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="1.0"
           strokeLinecap="round"
           {...getStrokeMotion(0.82, 0.55)}
@@ -344,7 +344,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
           y1="18"
           x2="32"
           y2="28"
-          stroke="#777765"
+          stroke="var(--theme-muted)"
           strokeWidth="0.85"
           strokeLinecap="round"
           strokeDasharray="1.5 2"
@@ -369,7 +369,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="52"
         x2="56"
         y2="52"
-        stroke="#292722"
+        stroke="var(--theme-ink)"
         strokeWidth="1.15"
         strokeLinecap="round"
         {...getStrokeMotion(0.05, 0.8)}
@@ -378,7 +378,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
       {/* Step 2: Primary Solid Timber Frame Block */}
       <motion.path
         d="M 12 52 L 12 18 L 34 18 L 34 52 Z"
-        stroke="#292722"
+        stroke="var(--theme-ink)"
         strokeWidth="1.25"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -388,7 +388,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
       {/* Step 3: Interlocking Tenon & Mortise Lap Joint */}
       <motion.path
         d="M 34 24 L 50 24 L 50 46 L 34 46"
-        stroke="#292722"
+        stroke="var(--theme-ink)"
         strokeWidth="1.2"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -396,7 +396,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
       />
       <motion.path
         d="M 26 24 L 34 24 L 34 35 L 26 35 Z"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.95"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -409,7 +409,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="22"
         x2="18"
         y2="48"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         strokeLinecap="round"
         strokeDasharray="2 3"
@@ -420,7 +420,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="38"
         x2="24"
         y2="48"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         strokeLinecap="round"
         strokeDasharray="2 3"
@@ -431,7 +431,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="28"
         x2="42"
         y2="42"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         strokeLinecap="round"
         strokeDasharray="2 3"
@@ -444,7 +444,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="14"
         x2="34"
         y2="14"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.85"
         strokeLinecap="round"
         {...getStrokeMotion(0.72, 0.5)}
@@ -454,7 +454,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="14"
         x2="12"
         y2="18"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.85"
         strokeLinecap="round"
         {...getStrokeMotion(0.75, 0.35)}
@@ -465,7 +465,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         cx="44"
         cy="35"
         r="3.5"
-        stroke="#292722"
+        stroke="var(--theme-ink)"
         strokeWidth="1.1"
         strokeLinecap="round"
         {...getStrokeMotion(0.8, 0.6)}
@@ -474,7 +474,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         cx="44"
         cy="35"
         r="1.2"
-        fill="#777765"
+        fill="var(--theme-muted)"
         {...getStrokeMotion(0.86, 0.3)}
       />
 
@@ -484,7 +484,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="18"
         x2="6"
         y2="52"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         strokeDasharray="2 2"
         {...getStrokeMotion(0.9, 0.6)}
@@ -494,7 +494,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="18"
         x2="8"
         y2="18"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         {...getStrokeMotion(0.94, 0.25)}
       />
@@ -503,7 +503,7 @@ export const ArchitecturalServiceIcon: React.FC<ArchitecturalServiceIconProps> =
         y1="52"
         x2="8"
         y2="52"
-        stroke="#777765"
+        stroke="var(--theme-muted)"
         strokeWidth="0.75"
         {...getStrokeMotion(0.96, 0.25)}
       />

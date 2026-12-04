@@ -30,23 +30,23 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onStart
       role="dialog"
       aria-modal="true"
       aria-labelledby="about-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-6 md:p-10 bg-[#292722]/85 backdrop-blur-md overflow-y-auto animate-fadeIn"
+      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-6 md:p-10 bg-[#12110F]/85 backdrop-blur-md overflow-y-auto animate-fadeIn"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl bg-[#F5F2EC] text-[#292722] border border-[#292722]/15 shadow-2xl my-auto overflow-hidden"
+        className="relative w-full max-w-4xl bg-canvas text-ink border border-ink/15 shadow-2xl my-auto overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Header */}
-        <div className="flex items-center justify-between px-4 sm:px-8 py-3.5 sm:py-5 border-b border-[#292722]/10 bg-[#F5F2EC]">
-          <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.22em] text-[#777765]">
+        <div className="flex items-center justify-between px-4 sm:px-8 py-3.5 sm:py-5 border-b border-ink/10 bg-canvas">
+          <span className="text-[11px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.22em] text-muted">
             Studio Monograph · About Atelier / 08
           </span>
 
           <button
             type="button"
             onClick={onClose}
-            className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center -mr-1 text-[#292722] hover:text-[#777765] transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#292722] cursor-pointer"
+            className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center -mr-1 text-ink hover:text-muted transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-ink cursor-pointer"
             aria-label="Close studio monograph"
           >
             <X className="w-5 h-5" />
@@ -54,9 +54,9 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onStart
         </div>
 
         {/* Content */}
-        <div className="max-h-[82vh] sm:max-h-[80vh] overflow-y-auto p-5 sm:p-10 md:p-14 space-y-8 sm:space-y-10">
+        <div className="max-h-[82vh] sm:max-h-[80vh] overflow-y-auto p-5 sm:p-10 md:p-14 space-y-7 sm:space-y-10">
           <div>
-            <span className="text-xs uppercase tracking-[0.26em] font-medium text-[#777765] block mb-3">
+            <span className="text-xs uppercase tracking-[0.26em] font-medium text-muted block mb-3">
               Architectural Lineage
             </span>
             <StaggeredHeading
@@ -69,11 +69,11 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onStart
               delay={0.15}
               staggerDelay={0.14}
               duration={0.85}
-              className="text-3xl sm:text-4xl md:text-5xl font-serif font-light text-[#292722] leading-tight"
+              className="text-3xl sm:text-4xl md:text-5xl font-serif font-light text-ink leading-tight"
             />
           </div>
 
-          <div className="space-y-6 text-sm sm:text-base text-[#34332F]/85 font-light leading-relaxed">
+          <div className="space-y-5 sm:space-y-6 text-sm sm:text-base text-ink/80 font-light leading-relaxed">
             <p>
               Founded in Ahmedabad, ATELIER / 08 draws daily inspiration from the city&apos;s storied dialogue with modern architecture. Surrounded by the profound brick vaults of Louis Kahn, the brutalist concrete poeticism of Le Corbusier, and the climatic sensitivity of Balkrishna Doshi, we approach interior architecture as a continuation of timeless spatial honesty.
             </p>
@@ -83,64 +83,64 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onStart
           </div>
 
           {/* Heritage & Practice pillars */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-6 border-t border-[#292722]/10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 pt-6 border-t border-ink/10">
             <div>
-              <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#777765] block mb-2">
+              <span className="text-xs uppercase tracking-[0.2em] font-medium text-muted block mb-2">
                 01. The Art of Subtraction
               </span>
-              <p className="text-xs sm:text-sm text-[#34332F]/80 font-light leading-relaxed">
+              <p className="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
                 We strip away visual clutter until only essential proportions, sculptural shadows, and authentic textures remain.
               </p>
             </div>
 
             <div>
-              <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#777765] block mb-2">
+              <span className="text-xs uppercase tracking-[0.2em] font-medium text-muted block mb-2">
                 02. The Mastery of Joinery
               </span>
-              <p className="text-xs sm:text-sm text-[#34332F]/80 font-light leading-relaxed">
+              <p className="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
                 Every transition between stone, timber, and plaster is custom-detailed at 1:1 scale with generational artisans and stonemasons.
               </p>
             </div>
 
             <div>
-              <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#777765] block mb-2">
+              <span className="text-xs uppercase tracking-[0.2em] font-medium text-muted block mb-2">
                 03. Daylight as Structure
               </span>
-              <p className="text-xs sm:text-sm text-[#34332F]/80 font-light leading-relaxed">
+              <p className="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
                 We calibrate aperture positions, courtyard vistas, and matte surfaces to soften harsh sun into a soothing, ambient light bath.
               </p>
             </div>
 
             <div>
-              <span className="text-xs uppercase tracking-[0.2em] font-medium text-[#777765] block mb-2">
+              <span className="text-xs uppercase tracking-[0.2em] font-medium text-muted block mb-2">
                 04. Acoustic Serenity
               </span>
-              <p className="text-xs sm:text-sm text-[#34332F]/80 font-light leading-relaxed">
+              <p className="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
                 Quiet luxury is literally quiet. We engineer room acoustics through linen linings, acoustic wool, and micro-climate airflow.
               </p>
             </div>
           </div>
 
           {/* Practice Details Strip */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-[#292722]/10 text-xs">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 pt-6 border-t border-ink/10 text-xs">
             <div>
-              <span className="text-[#777765] uppercase tracking-wider block mb-1">Collaborators</span>
-              <p className="font-light text-[#292722]">Trivedi Stone, Studio Kōzo, Jansen Systems</p>
+              <span className="text-muted uppercase tracking-wider block mb-1">Collaborators</span>
+              <p className="font-light text-ink">Trivedi Stone, Studio Kōzo, Jansen Systems</p>
             </div>
             <div>
-              <span className="text-[#777765] uppercase tracking-wider block mb-1">Geographic Scope</span>
-              <p className="font-light text-[#292722]">Ahmedabad, Mumbai, Delhi, London, Dubai</p>
+              <span className="text-muted uppercase tracking-wider block mb-1">Geographic Scope</span>
+              <p className="font-light text-ink">Ahmedabad, Mumbai, Delhi, London, Dubai</p>
             </div>
             <div>
-              <span className="text-[#777765] uppercase tracking-wider block mb-1">Annual Cap</span>
-              <p className="font-light text-[#292722]">Maximum 6 commissions per year</p>
+              <span className="text-muted uppercase tracking-wider block mb-1">Annual Cap</span>
+              <p className="font-light text-ink">Maximum 6 commissions per year</p>
             </div>
           </div>
 
           {/* Action Footer */}
-          <div className="pt-8 border-t border-[#292722]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <span className="text-xs text-[#777765] uppercase tracking-[0.2em]">
-              Accepting commissions for 2025 – 2026
+          <div className="pt-6 sm:pt-8 border-t border-ink/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <span className="text-xs text-muted uppercase tracking-[0.2em]">
+              Accepting commissions for Q4 2026 – Q1 2027
             </span>
 
             <button
@@ -149,7 +149,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose, onStart
                 onClose();
                 onStartProject();
               }}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-xs uppercase tracking-[0.2em] font-medium bg-[#292722] text-[#F5F2EC] hover:bg-[#34332F] transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-xs uppercase tracking-[0.2em] font-medium bg-ink text-canvas hover:bg-ink-soft transition-colors cursor-pointer"
             >
               <span>Initiate a Project</span>
               <ArrowUpRight className="w-3.5 h-3.5" />

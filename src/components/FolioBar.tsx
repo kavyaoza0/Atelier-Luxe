@@ -46,10 +46,10 @@ export const FolioBar: React.FC<FolioBarProps> = ({ onOpenProject }) => {
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 16, scale: 0.96 }}
           transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed bottom-6 right-6 z-40 hidden xl:flex items-center gap-2 bg-[#292722]/95 backdrop-blur-md text-[#F5F2EC] px-4 py-2 border border-[#E8E1D7]/20 shadow-[0_16px_40px_rgba(41,39,34,0.22)]"
+          className="fixed bottom-6 right-6 z-40 hidden xl:flex items-center gap-2 bg-[#181613]/92 backdrop-blur-md text-[#F6F3ED] px-4 py-2 border border-white/12 dark:border-white/20 shadow-[0_16px_40px_rgba(0,0,0,0.28)]"
         >
-          <div className="flex items-center gap-2 pr-3 border-r border-[#E8E1D7]/20 text-[10px] uppercase tracking-[0.22em] text-[#E8E1D7]/80 font-mono">
-            <Layers className="w-3.5 h-3.5 text-[#E8E1D7]" />
+          <div className="flex items-center gap-2 pr-3 border-r border-white/15 text-[10px] uppercase tracking-[0.22em] text-[#EAE4DA]/80 font-mono">
+            <Layers className="w-3.5 h-3.5 text-[#EAE4DA]" />
             <span>Archive:</span>
           </div>
 
@@ -61,7 +61,7 @@ export const FolioBar: React.FC<FolioBarProps> = ({ onOpenProject }) => {
                 onClick={() => onOpenProject(proj)}
                 onMouseEnter={() => setHoveredProject(proj)}
                 onMouseLeave={() => setHoveredProject(null)}
-                className="px-2.5 py-1 text-[11px] font-mono hover:bg-white/15 text-[#F5F2EC] transition-colors cursor-pointer"
+                className="px-2.5 py-1 text-[11px] font-mono hover:bg-white/12 text-[#F6F3ED] transition-colors cursor-pointer"
                 aria-label={`Open Plate ${proj.number}: ${proj.title}`}
               >
                 {proj.number}
@@ -73,7 +73,7 @@ export const FolioBar: React.FC<FolioBarProps> = ({ onOpenProject }) => {
             <motion.div
               initial={{ opacity: 0, x: -6 }}
               animate={{ opacity: 1, x: 0 }}
-              className="pl-3 border-l border-[#E8E1D7]/20 text-[10px] text-[#E8E1D7] uppercase tracking-[0.16em] whitespace-nowrap"
+              className="pl-3 border-l border-white/15 text-[10px] text-[#EAE4DA] uppercase tracking-[0.16em] whitespace-nowrap"
             >
               {hoveredProject.title}
             </motion.div>

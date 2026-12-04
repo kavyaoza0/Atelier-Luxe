@@ -620,7 +620,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
     <section
       ref={containerRef}
       id="traverse"
-      className="relative h-[320vh] sm:h-[400vh] lg:h-[480vh] bg-[#141311] text-[#F5F2EC]"
+      className="relative h-[320vh] sm:h-[400vh] lg:h-[480vh] bg-[#12110F] text-[#F6F3ED] dark:border-y dark:border-white/10"
     >
       {/* Viewport Container: Switches to Fixed Overlay when in Full Immersion Mode */}
       <div
@@ -631,7 +631,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
         onTouchEnd={handleTouchEnd}
         className={
           isFullscreen
-            ? 'fixed inset-0 z-50 h-[100dvh] w-full overflow-hidden flex flex-col justify-between select-none bg-[#141311]'
+            ? 'fixed inset-0 z-50 h-[100dvh] w-full overflow-hidden flex flex-col justify-between select-none bg-[#12110F]'
             : 'sticky top-0 h-[100dvh] min-h-[560px] max-h-screen w-full overflow-hidden flex flex-col justify-between select-none'
         }
         onMouseMove={handleMouseMove}
@@ -640,7 +640,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
         {/* Ambient Canvas: Dust Motes & Volumetric Sunlight */}
         <canvas
           ref={canvasRef}
-          className="absolute inset-0 pointer-events-none z-10 opacity-70"
+          className="absolute inset-0 pointer-events-none z-10 opacity-65"
         />
 
         {/* 3D Perspective Chamber Stage */}
@@ -665,18 +665,12 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 scale: tunnelScale,
                 opacity: tunnelOpacity,
               }}
-              className="absolute inset-[8%] sm:inset-[10%] border border-[#E8E1D7]/15 pointer-events-none z-20 flex items-center justify-center"
+              className="absolute inset-[8%] sm:inset-[10%] border border-[#EAE4DA]/12 pointer-events-none z-20 flex items-center justify-center"
             >
-              <div className="w-[88%] sm:w-[85%] h-[88%] sm:h-[85%] border border-[#E8E1D7]/10 relative">
-                {/* Crosshairs at grid corners */}
-                <span className="absolute -top-1.5 -left-1.5 text-[9px] font-mono text-[#E8E1D7]/40">+</span>
-                <span className="absolute -top-1.5 -right-1.5 text-[9px] font-mono text-[#E8E1D7]/40">+</span>
-                <span className="absolute -bottom-1.5 -left-1.5 text-[9px] font-mono text-[#E8E1D7]/40">+</span>
-                <span className="absolute -bottom-1.5 -right-1.5 text-[9px] font-mono text-[#E8E1D7]/40">+</span>
-
+              <div className="w-[88%] sm:w-[85%] h-[88%] sm:h-[85%] border border-[#EAE4DA]/8 relative">
                 {/* Perspective depth horizon guide */}
-                <div className="absolute top-1/2 left-0 right-0 h-[1px] bg-[#E8E1D7]/10" />
-                <div className="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[#E8E1D7]/10" />
+                <div className="absolute top-1/2 left-0 right-0 h-[1px] bg-[#EAE4DA]/8" />
+                <div className="absolute left-1/2 top-0 bottom-0 w-[1px] bg-[#EAE4DA]/8" />
               </div>
             </motion.div>
 
@@ -692,7 +686,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
               <img
                 src={CHAMBERS[0].image}
                 alt={CHAMBERS[0].name}
-                className="w-full h-full object-cover brightness-[0.72] contrast-[1.05]"
+                className="w-full h-full object-cover brightness-[0.76] contrast-[1.04]"
                 onError={(e) => {
                   const target = e.currentTarget;
                   const fallback = 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85';
@@ -700,7 +694,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 }}
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141311] via-transparent to-[#141311]/70" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#12110F] via-transparent to-[#12110F]/65" />
             </motion.div>
 
             {/* Chamber 01 Layer */}
@@ -715,7 +709,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
               <img
                 src={CHAMBERS[1].image}
                 alt={CHAMBERS[1].name}
-                className="w-full h-full object-cover brightness-[0.72] contrast-[1.05]"
+                className="w-full h-full object-cover brightness-[0.76] contrast-[1.04]"
                 onError={(e) => {
                   const target = e.currentTarget;
                   const fallback = 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85';
@@ -723,7 +717,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 }}
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141311] via-transparent to-[#141311]/70" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#12110F] via-transparent to-[#12110F]/65" />
             </motion.div>
 
             {/* Chamber 02 Layer */}
@@ -738,7 +732,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
               <img
                 src={CHAMBERS[2].image}
                 alt={CHAMBERS[2].name}
-                className="w-full h-full object-cover brightness-[0.72] contrast-[1.05]"
+                className="w-full h-full object-cover brightness-[0.76] contrast-[1.04]"
                 onError={(e) => {
                   const target = e.currentTarget;
                   const fallback = 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85';
@@ -746,7 +740,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 }}
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141311] via-transparent to-[#141311]/70" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#12110F] via-transparent to-[#12110F]/65" />
             </motion.div>
 
             {/* Chamber 03 Layer */}
@@ -761,7 +755,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
               <img
                 src={CHAMBERS[3].image}
                 alt={CHAMBERS[3].name}
-                className="w-full h-full object-cover brightness-[0.72] contrast-[1.05]"
+                className="w-full h-full object-cover brightness-[0.76] contrast-[1.04]"
                 onError={(e) => {
                   const target = e.currentTarget;
                   const fallback = 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=85';
@@ -769,7 +763,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 }}
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141311] via-transparent to-[#141311]/70" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#12110F] via-transparent to-[#12110F]/65" />
             </motion.div>
           </div>
         </div>
@@ -790,13 +784,11 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 className="group relative flex items-center justify-center w-11 h-11 focus:outline-none cursor-pointer"
                 aria-label={`Inspect detail: ${spot.title}`}
               >
-                {/* Sonar Radar Pulse Ring */}
-                <span className="absolute w-8 h-8 rounded-full border border-[#E8E1D7]/50 animate-ping opacity-75" />
-                <span className="absolute w-5 h-5 rounded-full border border-[#E8E1D7] group-hover:scale-125 transition-transform duration-300" />
-                <span className="w-1.5 h-1.5 rounded-full bg-[#E8E1D7] group-hover:scale-150 transition-transform" />
+                <span className="absolute w-7 h-7 rounded-full border border-[#EAE4DA]/35 group-hover:scale-125 transition-transform duration-300" />
+                <span className="w-2 h-2 rounded-full bg-[#F6F3ED] group-hover:scale-125 transition-transform" />
 
                 {/* Micro Label Tooltip On Hover */}
-                <span className="absolute left-full ml-2.5 px-2 py-1 bg-[#141311]/90 backdrop-blur-md border border-[#E8E1D7]/20 text-[9px] uppercase tracking-[0.18em] text-[#E8E1D7] whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none font-mono">
+                <span className="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 sm:bottom-auto sm:left-full sm:translate-x-0 sm:ml-2.5 sm:mb-0 px-2.5 py-1 bg-[#12110F]/85 backdrop-blur-md border border-[#EAE4DA]/20 text-[9px] uppercase tracking-[0.18em] text-[#EAE4DA] whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none font-mono">
                   {spot.title}
                 </span>
               </button>
@@ -805,73 +797,78 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
         </div>
 
         {/* TOP HUD BAR */}
-        <header className="relative z-30 pt-3 sm:pt-6 px-4 sm:px-8 md:px-12 flex items-center justify-between border-b border-[#E8E1D7]/10 pb-2.5 sm:pb-3 bg-gradient-to-b from-[#141311]/95 to-transparent">
+        <header className="relative z-30 pt-4 sm:pt-6 px-4 sm:px-8 md:px-12 flex items-center justify-between gap-2 border-b border-white/10 pb-3 bg-gradient-to-b from-[#12110F]/85 via-[#12110F]/45 to-transparent">
           {/* Left Title & Live Depth Readout */}
-          <div className="flex items-center gap-3 sm:gap-6">
-            <div className="flex items-center gap-2 text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#E8E1D7] font-mono">
-              <Compass className="w-3.5 h-3.5 text-[#E8E1D7]" />
-              <span className="font-semibold text-white">3D Spatial Traversal</span>
-              <span className="text-[#A69F91] hidden md:inline">· Monograph 08</span>
+          <div className="flex items-center gap-3 sm:gap-6 min-w-0">
+            <div className="flex items-center gap-2 text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.24em] text-[#EAE4DA] font-mono truncate">
+              <Compass className="w-3.5 h-3.5 text-[#EAE4DA] shrink-0" />
+              <span className="font-semibold text-white sm:hidden">Traversal · 0{activeChamberIndex + 1}/04</span>
+              <span className="font-semibold text-white hidden sm:inline">3D Spatial Traversal</span>
+              <span className="text-[#9B9588] hidden md:inline">· Monograph 08</span>
             </div>
 
-            <div className="hidden lg:flex items-center gap-2 text-[9px] uppercase tracking-[0.18em] font-mono text-[#A69F91] border-l border-[#E8E1D7]/15 pl-4">
+            <div className="hidden lg:flex items-center gap-2 text-[9px] uppercase tracking-[0.18em] font-mono text-[#9B9588] border-l border-white/15 pl-4">
               <span>Datum:</span>
-              <span className="text-[#E8E1D7] font-medium">{activeChamber.elevation}</span>
+              <span className="text-[#EAE4DA] font-medium">{activeChamber.elevation}</span>
               <span className="opacity-30">|</span>
               <span>Light:</span>
-              <span className="text-[#E8E1D7] font-medium">{activeChamber.lightingTemp}</span>
+              <span className="text-[#EAE4DA] font-medium">{activeChamber.lightingTemp}</span>
             </div>
           </div>
 
-          {/* Center Chamber Step Controls */}
-          <div className="flex items-center gap-1 sm:gap-2 bg-[#292722]/80 backdrop-blur-md px-2 py-1 border border-[#E8E1D7]/15">
+          {/* Center Chamber Step Controls (Desktop & Tablet) */}
+          <div className="hidden sm:flex items-center gap-1 sm:gap-2 bg-[#12110F]/45 backdrop-blur-md px-1.5 sm:px-2 py-1 border border-white/12 shrink-0">
             <button
               type="button"
               onClick={goToPrevChamber}
               disabled={activeChamberIndex === 0}
-              className="p-1 text-[#E8E1D7] hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+              className="p-1 text-[#EAE4DA] hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
               title="Previous chamber (Left arrow)"
+              aria-label="Previous chamber"
             >
               <ChevronLeft className="w-3.5 h-3.5" />
             </button>
-            <span className="text-[10px] font-mono tracking-widest text-[#E8E1D7] px-1">
+            <span className="text-[10px] font-mono tracking-widest text-[#EAE4DA] px-1">
               0{activeChamberIndex + 1} / 04
             </span>
             <button
               type="button"
               onClick={goToNextChamber}
               disabled={activeChamberIndex === CHAMBERS.length - 1}
-              className="p-1 text-[#E8E1D7] hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+              className="p-1 text-[#EAE4DA] hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
               title="Next chamber (Right arrow / Space)"
+              aria-label="Next chamber"
             >
               <ChevronRight className="w-3.5 h-3.5" />
             </button>
           </div>
 
           {/* Right Action Tools: Audio Ambiance & Fullscreen Immersion */}
-          <div className="flex items-center gap-1.5 sm:gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
             <button
               type="button"
               onClick={toggleSpatialAudio}
-              className="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-none text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.18em] font-medium bg-[#292722]/80 hover:bg-[#292722] text-[#E8E1D7] border border-[#E8E1D7]/20 transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-none text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.18em] font-medium bg-[#12110F]/45 hover:bg-[#12110F]/75 backdrop-blur-md text-[#EAE4DA] border border-white/15 transition-colors cursor-pointer whitespace-nowrap"
               title="Toggle architectural room acoustic tone"
+              aria-label={isAudioActive ? 'Mute room tone' : 'Enable room tone'}
             >
-              {isAudioActive ? <Volume2 className="w-3.5 h-3.5 text-[#E8E1D7]" /> : <VolumeX className="w-3.5 h-3.5 text-[#A69F91]" />}
-              <span className="hidden sm:inline">{isAudioActive ? 'Acoustics: On' : 'Room Tone'}</span>
+              {isAudioActive ? <Volume2 className="w-3.5 h-3.5 text-[#EAE4DA]" /> : <VolumeX className="w-3.5 h-3.5 text-[#9B9588]" />}
+              <span className="hidden sm:inline">{isAudioActive ? 'Acoustics · On' : 'Room Tone'}</span>
             </button>
 
             <button
               type="button"
               onClick={toggleImmersion}
-              className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.18em] font-medium transition-colors cursor-pointer border ${
+              className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-[9px] sm:text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.18em] font-medium transition-colors cursor-pointer border whitespace-nowrap ${
                 isFullscreen
-                  ? 'bg-[#E8E1D7] text-[#141311] border-[#E8E1D7] shadow-sm font-semibold'
-                  : 'bg-[#292722]/80 hover:bg-[#292722] text-[#E8E1D7] border-[#E8E1D7]/20'
+                  ? 'bg-[#F6F3ED] text-[#12110F] border-[#F6F3ED] font-semibold'
+                  : 'bg-[#12110F]/45 hover:bg-[#12110F]/75 backdrop-blur-md text-[#EAE4DA] border-white/15'
               }`}
               title={isFullscreen ? 'Exit full immersion (Esc)' : 'Enter full immersion'}
             >
               {isFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
-              <span>{isFullscreen ? 'Exit Immersion' : 'Immersion'}</span>
+              <span className="sm:hidden">{isFullscreen ? 'Exit' : 'Immerse'}</span>
+              <span className="hidden sm:inline">{isFullscreen ? 'Exit Immersion' : 'Immersion'}</span>
             </button>
           </div>
         </header>
@@ -879,10 +876,10 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
         {/* CENTER LATERAL HUD OVERLAYS */}
         <div className="relative z-30 px-4 sm:px-8 md:px-12 flex-1 flex flex-col sm:flex-row items-start justify-between pointer-events-none pt-3 sm:pt-5 lg:pt-6 pb-2">
           {/* Desktop Left Spatial Chambers Waypoint Navigation */}
-          <div className="pointer-events-auto hidden sm:flex flex-col gap-1.5 sm:gap-2 max-w-[280px] bg-[#141311]/75 backdrop-blur-md p-3 sm:p-4 border border-[#E8E1D7]/15">
-            <div className="text-[9px] uppercase tracking-[0.24em] text-[#A69F91] mb-1 font-mono flex items-center justify-between">
+          <div className="pointer-events-auto hidden sm:flex flex-col gap-1.5 sm:gap-2 max-w-[270px] bg-[#12110F]/45 backdrop-blur-md p-3.5 sm:p-4 border border-white/10">
+            <div className="text-[9px] uppercase tracking-[0.24em] text-[#9B9588] mb-1 font-mono flex items-center justify-between">
               <span>Chambers (Z-Axis)</span>
-              <span className="text-[#E8E1D7] font-semibold">{activeChamber.number}/04</span>
+              <span className="text-[#EAE4DA] font-semibold">{activeChamber.number}/04</span>
             </div>
             {CHAMBERS.map((ch, idx) => {
               const isActive = idx === activeChamberIndex;
@@ -892,30 +889,30 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                   type="button"
                   onClick={() => scrollToChamber(idx)}
                   className={`group flex items-center gap-2 sm:gap-3 text-left py-1 transition-all cursor-pointer ${
-                    isActive ? 'opacity-100 translate-x-1' : 'opacity-40 hover:opacity-80'
+                    isActive ? 'opacity-100 translate-x-1' : 'opacity-45 hover:opacity-85'
                   }`}
                 >
                   <span
                     className={`font-mono text-[10px] w-4 sm:w-5 text-right transition-colors ${
-                      isActive ? 'text-[#E8E1D7] font-bold' : 'text-[#A69F91]'
+                      isActive ? 'text-[#EAE4DA] font-bold' : 'text-[#9B9588]'
                     }`}
                   >
                     {ch.number}
                   </span>
                   <span
                     className={`h-[1px] transition-all ${
-                      isActive ? 'w-6 sm:w-8 bg-[#E8E1D7]' : 'w-2 sm:w-3 bg-[#E8E1D7]/30 group-hover:w-4'
+                      isActive ? 'w-6 sm:w-8 bg-[#EAE4DA]' : 'w-2 sm:w-3 bg-[#EAE4DA]/30 group-hover:w-4'
                     }`}
                   />
                   <div className="flex flex-col">
                     <span
                       className={`text-[11px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.18em] transition-colors ${
-                        isActive ? 'text-[#F5F2EC] font-medium' : 'text-[#A69F91]'
+                        isActive ? 'text-[#F6F3ED] font-medium' : 'text-[#9B9588]'
                       }`}
                     >
                       {ch.name}
                     </span>
-                    <span className="text-[9px] tracking-[0.14em] text-[#A69F91]">
+                    <span className="text-[9px] tracking-[0.14em] text-[#9B9588]">
                       {ch.depthStart}m — {ch.depthEnd}m
                     </span>
                   </div>
@@ -925,15 +922,15 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
           </div>
 
           {/* Right Blueprint Floorplan Minimap with Interactive Depth Scrubber */}
-          <div className="pointer-events-auto hidden md:flex flex-col items-end gap-2.5 bg-[#141311]/80 backdrop-blur-md p-4 border border-[#E8E1D7]/15 max-w-[240px]">
-            <div className="flex items-center justify-between w-full gap-4 text-[9px] uppercase tracking-[0.22em] text-[#A69F91] font-mono border-b border-[#E8E1D7]/10 pb-2">
+          <div className="pointer-events-auto hidden md:flex flex-col items-end gap-2.5 bg-[#12110F]/45 backdrop-blur-md p-4 border border-white/10 max-w-[235px]">
+            <div className="flex items-center justify-between w-full gap-4 text-[9px] uppercase tracking-[0.22em] text-[#9B9588] font-mono border-b border-white/10 pb-2">
               <span>Section Elevation</span>
-              <span className="text-[#E8E1D7] font-semibold">{currentDepth.toFixed(1)}m</span>
+              <span className="text-[#EAE4DA] font-semibold">{currentDepth.toFixed(1)}m</span>
             </div>
 
             {/* SVG Architectural Longitudinal Section Plan */}
             <svg
-              className="w-48 h-20 text-[#E8E1D7]/40 stroke-current"
+              className="w-48 h-20 text-[#EAE4DA]/40 stroke-current"
               viewBox="0 0 192 80"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
@@ -949,8 +946,8 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 width="38"
                 height="45"
                 strokeWidth={activeChamberIndex === 0 ? '1.5' : '0.8'}
-                stroke={activeChamberIndex === 0 ? '#E8E1D7' : 'currentColor'}
-                fill={activeChamberIndex === 0 ? 'rgba(232, 225, 215, 0.12)' : 'none'}
+                stroke={activeChamberIndex === 0 ? '#EAE4DA' : 'currentColor'}
+                fill={activeChamberIndex === 0 ? 'rgba(234, 228, 218, 0.12)' : 'none'}
               />
               <rect
                 x="56"
@@ -958,8 +955,8 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 width="38"
                 height="37"
                 strokeWidth={activeChamberIndex === 1 ? '1.5' : '0.8'}
-                stroke={activeChamberIndex === 1 ? '#E8E1D7' : 'currentColor'}
-                fill={activeChamberIndex === 1 ? 'rgba(232, 225, 215, 0.12)' : 'none'}
+                stroke={activeChamberIndex === 1 ? '#EAE4DA' : 'currentColor'}
+                fill={activeChamberIndex === 1 ? 'rgba(234, 228, 218, 0.12)' : 'none'}
               />
               <rect
                 x="98"
@@ -967,8 +964,8 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 width="38"
                 height="50"
                 strokeWidth={activeChamberIndex === 2 ? '1.5' : '0.8'}
-                stroke={activeChamberIndex === 2 ? '#E8E1D7' : 'currentColor'}
-                fill={activeChamberIndex === 2 ? 'rgba(232, 225, 215, 0.12)' : 'none'}
+                stroke={activeChamberIndex === 2 ? '#EAE4DA' : 'currentColor'}
+                fill={activeChamberIndex === 2 ? 'rgba(234, 228, 218, 0.12)' : 'none'}
               />
               <rect
                 x="140"
@@ -976,23 +973,23 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 width="38"
                 height="43"
                 strokeWidth={activeChamberIndex === 3 ? '1.5' : '0.8'}
-                stroke={activeChamberIndex === 3 ? '#E8E1D7' : 'currentColor'}
-                fill={activeChamberIndex === 3 ? 'rgba(232, 225, 215, 0.12)' : 'none'}
+                stroke={activeChamberIndex === 3 ? '#EAE4DA' : 'currentColor'}
+                fill={activeChamberIndex === 3 ? 'rgba(234, 228, 218, 0.12)' : 'none'}
               />
 
               {/* Chamber index labels in SVG */}
-              <text x="33" y="46" fontSize="8" fill="#A69F91" textAnchor="middle" stroke="none">01</text>
-              <text x="75" y="48" fontSize="8" fill="#A69F91" textAnchor="middle" stroke="none">02</text>
-              <text x="117" y="44" fontSize="8" fill="#A69F91" textAnchor="middle" stroke="none">03</text>
-              <text x="159" y="46" fontSize="8" fill="#A69F91" textAnchor="middle" stroke="none">04</text>
+              <text x="33" y="46" fontSize="8" fill="#9B9588" textAnchor="middle" stroke="none">01</text>
+              <text x="75" y="48" fontSize="8" fill="#9B9588" textAnchor="middle" stroke="none">02</text>
+              <text x="117" y="44" fontSize="8" fill="#9B9588" textAnchor="middle" stroke="none">03</text>
+              <text x="159" y="46" fontSize="8" fill="#9B9588" textAnchor="middle" stroke="none">04</text>
 
               {/* Live Observer Position Pin along Z-Axis */}
               <circle
                 cx={14 + (currentDepth / 48) * 164}
                 cy="65"
                 r="3.5"
-                fill="#E8E1D7"
-                stroke="#141311"
+                fill="#EAE4DA"
+                stroke="#12110F"
                 strokeWidth="1.5"
               />
               <line
@@ -1000,7 +997,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 y1="10"
                 x2={14 + (currentDepth / 48) * 164}
                 y2="65"
-                stroke="#E8E1D7"
+                stroke="#EAE4DA"
                 strokeWidth="0.75"
                 strokeDasharray="2 2"
               />
@@ -1018,10 +1015,10 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                   const val = parseFloat(e.target.value);
                   activeProgress.set(val);
                 }}
-                className="w-full accent-[#E8E1D7] cursor-pointer h-1.5 bg-[#E8E1D7]/20 rounded-none touch-pan-x"
+                className="w-full accent-[#EAE4DA] cursor-pointer h-1 bg-[#EAE4DA]/20 rounded-none touch-pan-x"
                 aria-label="Spatial depth scrubber"
               />
-              <div className="flex items-center justify-between w-full text-[8px] uppercase tracking-[0.16em] text-[#A69F91] pt-1 font-mono">
+              <div className="flex items-center justify-between w-full text-[8px] uppercase tracking-[0.16em] text-[#9B9588] pt-1 font-mono">
                 <span>0.0m Ingress</span>
                 <span>48.0m Egress</span>
               </div>
@@ -1030,9 +1027,9 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
         </div>
 
         {/* BOTTOM ACTIVE CHAMBER MONOGRAPH HUD */}
-        <footer className="relative z-30 pb-[calc(1rem+env(safe-area-inset-bottom,0px))] sm:pb-8 px-4 sm:px-8 md:px-12 bg-gradient-to-t from-[#141311] via-[#141311]/95 to-transparent pt-3 sm:pt-8 pointer-events-auto max-h-[46dvh] sm:max-h-none overflow-y-auto no-scrollbar">
-          {/* Mobile Swipeable Chamber Chips */}
-          <div className="flex sm:hidden items-center gap-1.5 overflow-x-auto no-scrollbar pb-2 mb-2 pointer-events-auto">
+        <footer className="relative z-30 pb-[calc(1rem+env(safe-area-inset-bottom,0px))] sm:pb-8 px-4 sm:px-8 md:px-12 bg-gradient-to-t from-[#12110F]/95 via-[#12110F]/75 to-transparent pt-7 sm:pt-12 pointer-events-auto">
+          {/* Mobile Swipeable Chamber Stepper */}
+          <div className="flex sm:hidden items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 mb-2 pointer-events-auto">
             {CHAMBERS.map((ch, idx) => {
               const isActive = idx === activeChamberIndex;
               return (
@@ -1040,10 +1037,10 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                   key={ch.id}
                   type="button"
                   onClick={() => scrollToChamber(idx)}
-                  className={`shrink-0 flex items-center gap-1 px-2.5 py-1 text-[9px] uppercase tracking-[0.12em] font-mono transition-all border ${
+                  className={`shrink-0 flex items-center gap-1.5 px-3 py-1.5 text-[10px] uppercase tracking-[0.1em] font-mono transition-all border ${
                     isActive
-                      ? 'bg-[#E8E1D7] text-[#141311] border-[#E8E1D7] font-bold shadow-xs'
-                      : 'bg-[#141311]/85 text-[#A69F91] border-[#E8E1D7]/20 hover:text-[#E8E1D7]'
+                      ? 'bg-[#F6F3ED] text-[#12110F] border-[#F6F3ED] font-bold'
+                      : 'bg-[#12110F]/65 text-[#9B9588] border-white/15 hover:text-[#EAE4DA]'
                   }`}
                 >
                   <span>{ch.number}</span>
@@ -1054,48 +1051,73 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
           </div>
 
           <div className="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-6 items-end">
-            {/* Left: Active Chamber Identity & Typographic Title */}
+            {/* Left: Active Chamber Identity & Unboxed Material Palette Line */}
             <div className="md:col-span-6 lg:col-span-7">
-              <div className="flex items-center gap-2 sm:gap-3 mb-1 text-[9px] sm:text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.24em] text-[#E8E1D7]/75 font-mono">
+              <div className="flex items-center gap-2 sm:gap-3 mb-1 text-[9px] sm:text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.24em] text-[#EAE4DA]/75 font-mono">
                 <span>Chamber {activeChamber.number}</span>
                 <span className="opacity-40">/</span>
-                <span className="truncate max-w-[220px] sm:max-w-none">{activeChamber.subtitle}</span>
+                <span className="truncate max-w-[215px] sm:max-w-none">{activeChamber.subtitle}</span>
               </div>
 
-              <h2 className="text-lg sm:text-2xl md:text-4xl lg:text-5xl font-serif font-light tracking-[-0.01em] text-[#F5F2EC] mb-1 sm:mb-2">
+              <h2 className="text-[1.45rem] sm:text-3xl md:text-4xl lg:text-5xl font-serif font-light tracking-[-0.01em] text-[#F6F3ED] mb-1 sm:mb-2">
                 {activeChamber.name}
               </h2>
 
-              <p className="text-xs sm:text-sm text-[#E8E1D7]/85 font-light leading-relaxed max-w-xl italic font-serif line-clamp-2 sm:line-clamp-none">
+              <p className="hidden sm:block text-sm text-[#EAE4DA]/85 font-light leading-relaxed max-w-xl italic font-serif">
                 &ldquo;{activeChamber.quote}&rdquo;
               </p>
 
-              {/* Material Palette Tags */}
-              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2.5 mt-2.5 sm:mt-4">
-                <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-[#A69F91] mr-1 hidden sm:inline">
-                  Materials:
-                </span>
-                {activeChamber.materials.map((mat) => (
-                  <span
-                    key={mat}
-                    className="text-[9px] sm:text-[10px] uppercase tracking-[0.14em] font-mono px-2.5 py-1 bg-[#141311]/90 border border-[#E8E1D7]/30 text-[#F5F2EC] backdrop-blur-sm shadow-xs"
-                  >
-                    {mat}
-                  </span>
+              {/* Clean Unboxed Material Metadata Line */}
+              <div className="flex items-center gap-x-2 sm:flex-wrap sm:gap-x-2.5 sm:gap-y-1 mt-1 sm:mt-4 text-[10px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.16em] font-mono text-[#EAE4DA]/80 overflow-x-auto no-scrollbar whitespace-nowrap sm:whitespace-normal">
+                <span className="text-[#9B9588] shrink-0 hidden sm:inline">Materials ·</span>
+                {activeChamber.materials.map((mat, idx) => (
+                  <React.Fragment key={mat}>
+                    <span className="text-[#F6F3ED] shrink-0">{mat}</span>
+                    {idx < activeChamber.materials.length - 1 && (
+                      <span aria-hidden="true" className="text-[#9B9588]/60 shrink-0">·</span>
+                    )}
+                  </React.Fragment>
                 ))}
               </div>
             </div>
 
             {/* Right: Scroll Guidance & Project Archival Action */}
-            <div className="md:col-span-6 lg:col-span-5 flex flex-col md:items-end justify-between gap-2 sm:gap-4">
-              {/* Primary Interactive Navigation & Scroll Cue */}
-              <div className="flex items-center gap-2 sm:gap-3 px-3 py-2 bg-[#141311]/90 backdrop-blur-md border border-[#E8E1D7]/20 shadow-md">
-                <div className="flex items-center gap-1.5 text-xs text-[#E8E1D7]">
+            <div className="md:col-span-6 lg:col-span-5 flex flex-row md:flex-col items-center md:items-end justify-between gap-3 sm:gap-4 pt-2 sm:pt-0 border-t border-white/10 sm:border-t-0">
+              {/* Compact Mobile Step Arrows & Depth Telemetry */}
+              <div className="sm:hidden flex items-center gap-2.5">
+                <div className="flex items-center gap-1 border border-white/15 bg-[#12110F]/60 px-1 py-0.5">
                   <button
                     type="button"
                     onClick={goToPrevChamber}
                     disabled={activeChamberIndex === 0}
-                    className="p-1 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+                    className="p-1 text-[#EAE4DA] hover:text-white disabled:opacity-30 cursor-pointer"
+                    aria-label="Previous chamber"
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={goToNextChamber}
+                    disabled={activeChamberIndex === CHAMBERS.length - 1}
+                    className="p-1 text-[#EAE4DA] hover:text-white disabled:opacity-30 cursor-pointer"
+                    aria-label="Next chamber"
+                  >
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+                <span className="text-[10px] uppercase tracking-[0.14em] text-[#9B9588] font-mono">
+                  {currentDepth.toFixed(1)}m / 48m
+                </span>
+              </div>
+
+              {/* Primary Desktop Interactive Navigation & Scroll Cue */}
+              <div className="hidden sm:flex items-center gap-3 px-3 py-2 bg-[#12110F]/55 backdrop-blur-md border border-white/12">
+                <div className="flex items-center gap-1.5 text-xs text-[#EAE4DA]">
+                  <button
+                    type="button"
+                    onClick={goToPrevChamber}
+                    disabled={activeChamberIndex === 0}
+                    className="p-1 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
                     title="Previous Chamber"
                   >
                     <ChevronLeft className="w-4 h-4" />
@@ -1104,17 +1126,17 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                     type="button"
                     onClick={goToNextChamber}
                     disabled={activeChamberIndex === CHAMBERS.length - 1}
-                    className="p-1 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+                    className="p-1 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
                     title="Next Chamber"
                   >
                     <ChevronRight className="w-4 h-4" />
                   </button>
                 </div>
-                <div className="flex flex-col border-l border-[#E8E1D7]/20 pl-2.5">
-                  <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.2em] font-medium text-[#F5F2EC]">
+                <div className="flex flex-col border-l border-white/15 pl-2.5">
+                  <span className="text-[10px] uppercase tracking-[0.2em] font-medium text-[#F6F3ED]">
                     {isFullscreen ? 'Scroll Wheel / Keys to Traverse' : 'Scroll Vertically to Traverse'}
                   </span>
-                  <span className="text-[8px] sm:text-[9px] uppercase tracking-[0.14em] text-[#A69F91] font-mono">
+                  <span className="text-[9px] uppercase tracking-[0.14em] text-[#9B9588] font-mono">
                     Depth: {currentDepth.toFixed(1)}m of 48.0m
                   </span>
                 </div>
@@ -1125,10 +1147,11 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
                 <button
                   type="button"
                   onClick={() => onOpenProject(activeProject)}
-                  className="min-h-[40px] sm:min-h-0 flex items-center gap-2 text-xs uppercase tracking-[0.16em] sm:tracking-[0.2em] font-medium text-[#E8E1D7] pb-1 border-b border-[#E8E1D7] hover:text-[#FFFFFF] hover:border-[#FFFFFF] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] font-medium text-[#EAE4DA] pb-1 border-b border-[#EAE4DA] hover:text-white hover:border-white transition-colors cursor-pointer shrink-0"
                 >
-                  <span className="truncate max-w-[260px] sm:max-w-none">Inspect Archive: {activeProject.title}</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0" />
+                  <span className="sm:hidden">Inspect Archive</span>
+                  <span className="hidden sm:inline">Inspect Archive: {activeProject.title}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
                 </button>
               )}
             </div>
@@ -1139,7 +1162,7 @@ export const SpatialTraversal: React.FC<SpatialTraversalProps> = ({ onOpenProjec
       {/* Hotspot Inspection Slide-Over Drawer */}
       <AnimatePresence>
         {activeHotspot && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#141311]/80 backdrop-blur-md">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#12110F]/85 backdrop-blur-md">
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 15 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}

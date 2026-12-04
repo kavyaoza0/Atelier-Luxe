@@ -109,23 +109,23 @@ export const MaterialsStatement: React.FC = () => {
   return (
     <StaggerSection
       id="materials"
-      className="py-16 sm:py-24 md:py-32 lg:py-36 bg-[#E8E1D7]/50 border-t border-[#292722]/10 relative overflow-hidden"
+      className="py-16 sm:py-24 md:py-32 lg:py-36 bg-stone/55 border-t border-ink/10 relative overflow-hidden"
     >
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
-        {/* Section Header Folio with Animated Expanding Hairline */}
-        <StaggerItem step={0} className="relative pb-4 sm:pb-6 mb-8 sm:mb-10 md:mb-12">
-          <div className="flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.26em] text-[#777765]">
-            <span>05 — Material Study · Geology & Provenance</span>
-            <span className="hidden sm:inline">Tactile Palette Archive & Solar Ingress Simulation</span>
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12">
+        {/* Section Header Folio */}
+        <StaggerItem step={0} className="relative pb-4 sm:pb-6 mb-7 sm:mb-10 md:mb-12">
+          <div className="flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.26em] text-muted">
+            <span>05 — Material Study · Geology &amp; Provenance</span>
+            <span className="hidden sm:inline">Tactile Palette Archive &amp; Solar Ingress Simulation</span>
           </div>
-          <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-[#292722]/15" />
+          <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-ink/12" />
         </StaggerItem>
 
         {/* Full-width Immersive Photography Frame with Editorial Overlay & Micro-Parallax */}
         <StaggerItem step={1}>
         <div
           ref={heroImageContainerRef}
-          className="relative min-h-[380px] sm:min-h-0 aspect-[4/5] sm:aspect-[16/10] md:aspect-[21/10] w-full overflow-hidden bg-[#292722] border border-[#292722]/12 shadow-[0_28px_70px_rgba(41,39,34,0.09)] mb-10 sm:mb-14 md:mb-16 select-none"
+          className="relative min-h-[380px] sm:min-h-0 aspect-[4/5] sm:aspect-[16/10] md:aspect-[21/10] w-full overflow-hidden bg-[#1A1815] border border-ink/12 shadow-[0_28px_70px_rgba(0,0,0,0.14)] mb-10 sm:mb-14 md:mb-16 select-none"
         >
           {/* Parallax Macro Background Image with Smooth Daylight Filter Transitions */}
           <motion.img
@@ -158,44 +158,45 @@ export const MaterialsStatement: React.FC = () => {
             className="absolute inset-0 flex flex-col justify-end p-5 sm:p-10 md:p-16 pointer-events-none"
           >
             <div className="max-w-3xl">
-              <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.28em] font-medium text-[#E8E1D7] block mb-2 sm:mb-3">
-                Materiality & Patina
+              <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] sm:tracking-[0.28em] font-medium text-[#EAE4DA] block mb-2 sm:mb-3">
+                Materiality &amp; Patina
               </span>
               <StaggeredHeading
                 as="h2"
                 lines={[
                   { text: 'Material has a memory.' },
-                  { text: 'Light gives it life.', italic: true, className: 'text-[#E8E1D7]' },
+                  { text: 'Light gives it life.', italic: true, className: 'text-[#EAE4DA]' },
                 ]}
                 delay={0.15}
                 staggerDelay={0.16}
                 duration={0.9}
-                className="text-2xl sm:text-5xl md:text-6xl font-serif font-light text-[#F5F2EC] leading-[1.08] tracking-[-0.01em] mb-3 sm:mb-6"
+                className="text-2xl sm:text-5xl md:text-6xl font-serif font-light text-[#F6F3ED] leading-[1.08] tracking-[-0.01em] mb-2.5 sm:mb-6"
               />
-              <p className="text-xs sm:text-base md:text-lg text-[#F5F2EC]/85 font-light leading-relaxed max-w-2xl">
-                We gravitate toward materials that celebrate the passage of time rather than resist it. Unsealed stones that absorb stories, timbers that darken with age, and hand-worked plasters that reveal the artisan’s rhythmic stroke.
+              <p className="text-xs sm:text-base md:text-lg text-[#F6F3ED]/85 font-light leading-relaxed max-w-2xl">
+                We gravitate toward materials that celebrate the passage of time rather than resist it.
+                <span className="hidden sm:inline"> Unsealed stones that absorb stories, timbers that darken with age, and hand-worked plasters that reveal the artisan’s rhythmic stroke.</span>
               </p>
             </div>
           </motion.div>
 
           {/* Interactive Daylight Simulator & Solar Azimuth Telemetry Controls */}
-          <div className="absolute top-3 right-3 sm:top-6 sm:right-6 bg-[#292722]/90 backdrop-blur-md border border-white/15 p-2 sm:p-3.5 text-white flex flex-col sm:flex-row items-end sm:items-center gap-2 sm:gap-3 shadow-[0_12px_32px_rgba(0,0,0,0.3)] z-10">
-            <div className="flex items-center gap-2.5 pr-1 border-b sm:border-b-0 sm:border-r border-white/15 pb-2 sm:pb-0 sm:pr-3 text-[10px] tracking-[0.2em] font-mono text-[#E8E1D7]">
+          <div className="absolute top-3 left-3 right-3 sm:left-auto sm:top-6 sm:right-6 bg-[#181613]/75 backdrop-blur-md border border-white/15 px-2.5 py-1.5 sm:p-3 text-white flex items-center justify-between sm:justify-start gap-2 sm:gap-3 z-10">
+            <div className="flex items-center gap-2 sm:gap-2.5 sm:border-r border-white/15 sm:pr-3 text-[10px] tracking-[0.18em] sm:tracking-[0.2em] font-mono text-[#EAE4DA]">
               {/* Animated Rotating Azimuth Needle Dial */}
-              <div className="relative w-4 h-4 rounded-full border border-white/40 flex items-center justify-center">
+              <div className="relative w-4 h-4 rounded-full border border-white/35 flex items-center justify-center shrink-0">
                 <motion.div
                   animate={{ rotate: currentPhase.azimuthDeg }}
                   transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-                  className="w-[1px] h-3 bg-amber-300 origin-center"
+                  className="w-[1px] h-3 bg-amber-200 origin-center"
                 />
               </div>
               <div className="flex flex-col text-[9px] leading-tight">
                 <span className="font-semibold text-white/95">{currentPhase.altitude}</span>
-                <span className="text-[#E8E1D7]/70">{currentPhase.temp}</span>
+                <span className="text-[#EAE4DA]/70 hidden sm:inline">{currentPhase.temp}</span>
               </div>
             </div>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1">
               {(['dawn', 'noon', 'dusk'] as const).map((phase) => {
                 const isActive = lightPhase === phase;
                 return (
@@ -203,10 +204,10 @@ export const MaterialsStatement: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setLightPhase(phase)}
-                      className={`px-3 py-1.5 text-[10px] uppercase tracking-[0.18em] font-mono transition-all duration-300 cursor-pointer ${
+                      className={`px-2.5 sm:px-3 py-1.5 text-[10px] uppercase tracking-[0.16em] sm:tracking-[0.18em] font-mono transition-all duration-300 cursor-pointer whitespace-nowrap ${
                         isActive
-                          ? 'bg-[#E8E1D7] text-[#292722] font-semibold shadow-sm'
-                          : 'text-[#E8E1D7]/75 hover:text-white hover:bg-white/10'
+                          ? 'bg-[#F6F3ED] text-[#181613] font-semibold'
+                          : 'text-[#EAE4DA]/75 hover:text-white hover:bg-white/10'
                       }`}
                     >
                       {phase.toUpperCase()}
@@ -220,25 +221,46 @@ export const MaterialsStatement: React.FC = () => {
         </StaggerItem>
 
         {/* Tactile Material Lab & Provenance Inspector */}
-        <StaggerItem step={2} className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 pt-4 items-start">
+        <StaggerItem step={2} className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 pt-2 sm:pt-4 items-start">
           {/* Left Column: Specimen Selection with Magnetic Touch */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-2 mb-3">
-              <span className="text-xs uppercase tracking-[0.24em] font-medium text-[#777765]">
+              <span className="text-xs uppercase tracking-[0.24em] font-medium text-muted">
                 The Tactile Palette
               </span>
-              <span className="h-[1px] w-6 bg-[#292722]/20" />
+              <span className="h-[1px] w-6 bg-ink/20" />
             </div>
 
-            <h3 className="text-2xl sm:text-3xl font-serif font-light text-[#292722] mb-4">
+            <h3 className="text-2xl sm:text-3xl font-serif font-light text-ink mb-3 sm:mb-4">
               Honest substances, unadorned.
             </h3>
-            <p className="text-sm text-[#34332F]/80 font-light leading-relaxed mb-6">
+            <p className="text-sm text-ink/75 font-light leading-relaxed mb-5 sm:mb-6">
               Every interior is anchored by an uncompromising dialogue between mineral, fiber, and botanical matter. Select an element to inspect its architectural provenance and sensory profile.
             </p>
 
-            {/* Material Selector List */}
-            <div className="space-y-2">
+            {/* Mobile/Tablet Horizontal Specimen Tabs (avoids vertical congestion) */}
+            <div className="flex lg:hidden items-center gap-2 overflow-x-auto no-scrollbar pb-2 -mx-1 px-1">
+              {materialsData.map((mat) => {
+                const isActive = selectedMaterial.id === mat.id;
+                return (
+                  <button
+                    key={mat.id}
+                    type="button"
+                    onClick={() => setSelectedMaterial(mat)}
+                    className={`shrink-0 px-3.5 py-2.5 border text-[11px] uppercase tracking-[0.15em] font-mono transition-colors cursor-pointer whitespace-nowrap ${
+                      isActive
+                        ? 'bg-ink text-canvas border-ink font-medium'
+                        : 'bg-surface/75 text-muted border-ink/15 hover:text-ink'
+                    }`}
+                  >
+                    {mat.name}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Desktop Vertical Material Selector List */}
+            <div className="hidden lg:block space-y-2">
               {materialsData.map((mat) => {
                 const isActive = selectedMaterial.id === mat.id;
                 return (
@@ -248,19 +270,19 @@ export const MaterialsStatement: React.FC = () => {
                       onClick={() => setSelectedMaterial(mat)}
                       className={`w-full text-left py-3.5 px-4 border transition-all duration-300 flex items-center justify-between cursor-pointer ${
                         isActive
-                          ? 'border-[#292722] bg-[#F5F2EC] text-[#292722] shadow-[0_4px_16px_rgba(41,39,34,0.06)] font-medium translate-x-1'
-                          : 'border-[#292722]/10 bg-transparent text-[#777765] hover:text-[#292722] hover:border-[#292722]/30 hover:bg-[#F5F2EC]/40'
+                          ? 'border-ink bg-surface text-ink shadow-[0_6px_20px_rgba(0,0,0,0.08)] font-medium translate-x-1'
+                          : 'border-ink/12 bg-transparent text-muted hover:text-ink hover:border-ink/30 hover:bg-surface/50'
                       }`}
                     >
                       <div className="flex items-center gap-3">
                         <span
                           className={`w-1.5 h-1.5 rounded-full transition-colors ${
-                            isActive ? 'bg-[#292722]' : 'bg-transparent border border-[#777765]'
+                            isActive ? 'bg-ink' : 'bg-transparent border border-muted'
                           }`}
                         />
                         <span className="text-xs uppercase tracking-[0.16em]">{mat.name}</span>
                       </div>
-                      <span className="text-[10px] text-[#777765] tracking-wider uppercase font-mono">
+                      <span className="text-[10px] text-muted tracking-wider uppercase font-mono">
                         {isActive ? 'Active' : 'Inspect ↗'}
                       </span>
                     </button>
@@ -271,7 +293,7 @@ export const MaterialsStatement: React.FC = () => {
           </div>
 
           {/* Right Column: Active Specimen Specification Sheet with AnimatePresence */}
-          <div className="lg:col-span-8 bg-[#F5F2EC] p-5 sm:p-8 md:p-10 border border-[#292722]/12 shadow-[0_8px_36px_rgba(41,39,34,0.04)] min-h-[420px] relative overflow-hidden">
+          <div className="lg:col-span-8 bg-surface p-5 sm:p-8 md:p-10 border border-ink/12 shadow-[0_8px_36px_rgba(0,0,0,0.06)] sm:min-h-[420px] relative overflow-hidden">
             <AnimatePresence mode="wait">
               <motion.div
                 key={selectedMaterial.id}
@@ -279,54 +301,52 @@ export const MaterialsStatement: React.FC = () => {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-                className="space-y-6"
+                className="space-y-5 sm:space-y-6"
               >
-                {/* Specimen Header & Geological Provenance */}
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-6 border-b border-[#292722]/10">
+                {/* Specimen Header & Unboxed Geological Provenance */}
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 pb-5 sm:pb-6 border-b border-ink/10">
                   <div>
-                    <span className="text-[10px] uppercase tracking-[0.24em] font-mono text-[#777765] block mb-1">
+                    <span className="text-[10px] uppercase tracking-[0.24em] font-mono text-muted block mb-1">
                       Specimen No. {materialsData.findIndex((m) => m.id === selectedMaterial.id) + 1} / 05
                     </span>
-                    <h4 className="text-2xl sm:text-3xl md:text-4xl font-serif text-[#292722]">
+                    <h4 className="text-2xl sm:text-3xl md:text-4xl font-serif text-ink">
                       {selectedMaterial.name}
                     </h4>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#292722] bg-[#E8E1D7] px-3 py-1">
-                      {selectedMaterial.origin}
-                    </span>
+                  <div className="text-[10px] uppercase tracking-[0.2em] font-mono text-muted">
+                    Provenance · <span className="text-ink font-medium">{selectedMaterial.origin}</span>
                   </div>
                 </div>
 
                 {/* Prose Summary */}
-                <div className="py-2">
-                  <p className="text-base text-[#34332F]/90 font-light leading-relaxed">
+                <div className="py-1 sm:py-2">
+                  <p className="text-sm sm:text-base text-ink/85 font-light leading-relaxed">
                     {selectedMaterial.description}
                   </p>
                 </div>
 
                 {/* Animated Tactile Sensory Metrics */}
-                <div className="pt-2 pb-4">
-                  <span className="text-[10px] uppercase tracking-[0.22em] font-mono text-[#777765] block mb-4">
+                <div className="pt-1 pb-2 sm:pt-2 sm:pb-4">
+                  <span className="text-[10px] uppercase tracking-[0.22em] font-mono text-muted block mb-3.5 sm:mb-4">
                     Tactile Sensory Calibration
                   </span>
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
                     {activeMetrics.map((metric) => (
-                      <div key={metric.label} className="space-y-1.5">
+                      <div key={metric.label} className="space-y-1.5 sm:space-y-2">
                         <div className="flex items-center justify-between text-xs">
-                          <span className="text-[#34332F] font-medium">{metric.label}</span>
-                          <span className="font-mono text-[#777765] text-[11px]">{metric.value}%</span>
+                          <span className="text-ink font-medium">{metric.label}</span>
+                          <span className="font-mono text-muted text-[11px]">{metric.value}%</span>
                         </div>
-                        {/* Meter Bar */}
-                        <div className="w-full h-1.5 bg-[#E8E1D7] overflow-hidden">
+                        {/* Hairline Meter Bar */}
+                        <div className="w-full h-[2px] bg-stone overflow-hidden">
                           <motion.div
                             initial={{ width: 0 }}
                             animate={{ width: `${metric.value}%` }}
                             transition={{ duration: 0.85, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                            className="h-full bg-[#292722]"
+                            className="h-full bg-ink"
                           />
                         </div>
-                        <p className="text-[10px] text-[#777765] leading-snug pt-0.5">
+                        <p className="text-[11px] text-muted leading-snug pt-0.5">
                           {metric.note}
                         </p>
                       </div>
@@ -335,31 +355,31 @@ export const MaterialsStatement: React.FC = () => {
                 </div>
 
                 {/* Architectural Rigour Metrics */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-[#292722]/10 text-xs">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 pt-5 sm:pt-6 border-t border-ink/10 text-xs">
                   <div>
-                    <span className="uppercase tracking-[0.2em] text-[#777765] block mb-1 font-mono text-[10px]">
+                    <span className="uppercase tracking-[0.2em] text-muted block mb-1 font-mono text-[10px]">
                       Tactile Quality
                     </span>
-                    <p className="text-[#34332F] font-light leading-relaxed">
+                    <p className="text-ink/85 font-light leading-relaxed">
                       {selectedMaterial.tactileQuality}
                     </p>
                   </div>
 
                   <div>
-                    <span className="uppercase tracking-[0.2em] text-[#777765] block mb-1 font-mono text-[10px]">
+                    <span className="uppercase tracking-[0.2em] text-muted block mb-1 font-mono text-[10px]">
                       Studio Application
                     </span>
-                    <p className="text-[#34332F] font-light leading-relaxed">
+                    <p className="text-ink/85 font-light leading-relaxed">
                       {selectedMaterial.application}
                     </p>
                   </div>
 
                   {selectedMaterial.lrv && (
                     <div>
-                      <span className="uppercase tracking-[0.2em] text-[#777765] block mb-1 font-mono text-[10px]">
+                      <span className="uppercase tracking-[0.2em] text-muted block mb-1 font-mono text-[10px]">
                         Light Reflectance Value (LRV)
                       </span>
-                      <p className="text-[#34332F] font-light leading-relaxed font-mono">
+                      <p className="text-ink/85 font-light leading-relaxed font-mono">
                         {selectedMaterial.lrv}
                       </p>
                     </div>
@@ -367,10 +387,10 @@ export const MaterialsStatement: React.FC = () => {
 
                   {selectedMaterial.patinaProfile && (
                     <div>
-                      <span className="uppercase tracking-[0.2em] text-[#777765] block mb-1 font-mono text-[10px]">
+                      <span className="uppercase tracking-[0.2em] text-muted block mb-1 font-mono text-[10px]">
                         25-Year Patina Profile
                       </span>
-                      <p className="text-[#34332F] font-light leading-relaxed">
+                      <p className="text-ink/85 font-light leading-relaxed">
                         {selectedMaterial.patinaProfile}
                       </p>
                     </div>
